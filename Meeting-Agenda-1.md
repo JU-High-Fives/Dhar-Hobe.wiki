@@ -1,4 +1,3 @@
-# Meeting Agenda 1
 ## Date Time and Platform
 `28 November 2023` `9:00 PM` `Discord`
 ## Meeting Chair and Note Taker
