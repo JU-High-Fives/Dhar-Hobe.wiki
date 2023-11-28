@@ -11,3 +11,5 @@
 ## General Items
 * Allocate some of the team members to check coding standards. They should come up with at-least 2 coding standards.
 * Allocate other team members to check documentation tool(s). They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code level documentation.
+
+![Meeting_01_Agenda_1_page-0001](https://github.com/JU-High-Fives/Product-Management-System/assets/50805240/7f4b5381-bb2a-4da1-a481-0abdca435484)
