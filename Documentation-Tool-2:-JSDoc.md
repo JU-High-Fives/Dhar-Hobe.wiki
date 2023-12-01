@@ -40,7 +40,7 @@ Or use the following command to install it for a single project:
 
 ![4](https://github.com/JU-High-Fives/Product-Management-System/assets/51522304/3223096d-9f76-4f1c-a851-a2bae330d6ef)
 
-##Usage
+## Usage
 
 Click: [Video Link](https://www.youtube.com/watch?v=Nqv6UkTROak).
 
