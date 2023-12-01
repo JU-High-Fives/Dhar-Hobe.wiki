@@ -1,6 +1,6 @@
 # Coding Standards
 ## Author:  
-_`Fariha Rahman Saba (FS)`_
+_`Fariha Rahman Saba (FR)`_
 
 ---
 
