@@ -21,8 +21,26 @@
     Content for Intended Audience goes here.
 
 ## 1.3 **Intended Use**
+   The intended audience of our SRS has been declared in the previous section. In this section, we will discuss how they can use the SRS for better understanding.
+   
+   ### 1.3.1 **Developers**
+    * Developers refer to the SRS to understand required functionalities, user interactions, and constraints to guide the development process. 
+    * They use the provided functional requirements to build the system features and ensure compliance with specified constraints.
+   
+   ### 1.3.2 **Testers**
+    * Testers utilize the SRS to create test scenarios, validate expected system behaviors.
+    * They ensure that the system meets the specified functional and non-functional requirements.
+  
+   ### 1.3.3 **Project Managers**
+    * Project managers use the SRS to understand the scope of the project, user needs, and constraints. 
+    * They ensure that the project aligns with user expectations and oversee that the development process meets the specified requirements.
+   
+   ### 1.3.4 **Stakeholders (Leadership, Sales, Marketing)**
+    * Stakeholders refer to the SRS to understand the product scope, target user classes, and characteristics.
+   
+   ### 1.3.5 **Users (Renters and Rentees)**
+    * For users (renters and rentees), their interaction with the system primarily occurs through the functional requirements.
 
-    Content for Intended Use goes here.
 
 ## 1.4 **Product Scope**
 
