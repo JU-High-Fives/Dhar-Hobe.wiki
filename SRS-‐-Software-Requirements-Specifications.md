@@ -18,7 +18,58 @@
 
 ## 1.2 **Intended Audience**
 
-    Content for Intended Audience goes here.
+### Target Audience:
+The Software Requirements Specification is designed to cater to a diverse audience involved in the development and utilization of the Product Renting System. The primary stakeholders include software administrators responsible for system management, business analysts (BAs) tasked with understanding and defining business requirements, project managers (PMs) overseeing the development process, developers engaged in coding and implementation, QA/QC engineers ensuring product quality, and end-users comprising both sellers and buyers interacting with the rental platform.
+Additionally, the document addresses the needs of marketing staff responsible for promoting the product renting system, testers responsible for validating system functionality, and potential investors interested in gaining insights into the project's scope and requirements. By considering this comprehensive audience, the Software Requirements Specification aims to effectively communicate the essential details to ensure a shared understanding and successful development of the Product Renting System.
+<ol>
+<li>Administrators of the Software:</li>
+<ul>
+<li>These individuals are responsible for managing and maintaining the overall software infrastructure.</li>
+<li>They will use the SRS to understand system requirements, deployment considerations, and potential administrative tasks associated with the Product Renting System.</li>
+</ul>
+<li>Business Analysts (BAs):</li>
+<ul>
+<li>BAs play a crucial role in understanding business needs and translating them into functional requirements.</li>
+<li>The SRS provides detailed information about the business logic, user interactions, and functional specifications, aiding BAs in their analysis and documentation.</li>
+</ul>
+<li>Project Managers (PMs):</li>
+<ul>
+<li>PMs oversee the development process, ensuring that it aligns with business goals and is completed within the specified constraints.</li>
+<li>The SRS serves as a foundational document for project planning, providing insights into project scope, timelines, and resource requirements.</li>
+</ul>
+<li>Developers:</li>
+<ul>
+<li>Developers are involved in the actual coding and implementation of the Product Renting System.</li>
+<li>The SRS outlines technical specifications, system architecture, and data flow, guiding developers in building the system according to the defined requirements.</li>
+</ul>
+<li>QA/QC Engineers:</li>
+<ul>
+<li>Quality assurance and quality control engineers focus on ensuring the reliability and performance of the system.</li>
+<li>The SRS provides a basis for developing test cases and validating that the implemented system meets the specified quality standards.</li>
+</ul>
+<li>Users (Sellers and Buyers):</li>
+<ul>
+<li>End-users, including both sellers and buyers, are the individuals who interact directly with the Product Renting System.</li>
+<li>The SRS communicates the expected user experience, features, and functionalities, helping users understand how to navigate and utilize the system effectively.</li>
+</ul>
+<li>Marketing Staff:</li>
+<ul>
+<li>Marketing teams are involved in promoting the Product Renting System to potential users.</li>
+<li>The SRS includes information about the system's unique selling points and features, aiding marketing staff in crafting compelling messages for promotion.</li>
+</ul>
+<li>Testers:</li>
+<ul>
+<li>Testers are responsible for executing test cases to identify and resolve any issues in the system.</li>
+<li>The SRS provides the foundation for developing comprehensive test plans, ensuring thorough testing of the system's functionalities.</li>
+</ul>
+<li>Investors:</li>
+<ul>
+<li>Investors are interested in understanding the project's scope, potential returns, and associated risks.</li>
+<li>The SRS offers a comprehensive overview of the Product Renting System, helping investors make informed decisions about supporting the project.</li>
+</ul>
+</ol>
+By tailoring information to each group's specific needs, the SRS aims to foster a shared understanding among the diverse stakeholders involved in the development and utilization of the Product Renting System.
+
 
 ## 1.3 **Intended Use**
    The intended audience of our SRS has been declared in the previous section. In this section, we will discuss how they can use the SRS for better understanding.
