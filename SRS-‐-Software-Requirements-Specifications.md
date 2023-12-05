@@ -112,7 +112,37 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 
 ## 2.2 **User Needs**
 
-    Content for User Needs goes here.
+This section of the Software Requirements Specification (SRS) articulates the specific requirements and expectations of the end-users, encompassing both sellers and buyers, within the context of the Product Renting System.
+<ol>
+<li>Sellers:</li>
+<ul>
+<li>Product Listing and Management: Sellers need a user-friendly interface to efficiently list their products for rent. This includes features such as uploading product details, images, and specifying rental terms.</li>
+<li>Order Management: Sellers require tools to manage and track rental orders, including the ability to accept, reject, or modify rental requests.</li>
+<li>Communication: A communication channel is essential, enabling sellers to interact with potential renters, negotiate terms, and address inquiries.</li>
+</ul>
+<li>Buyers:</li>
+<ul>
+<li>Search and Discovery: Buyers should have a seamless experience discovering products through a robust search and filtering system. This includes the ability to browse, search by category, and view detailed product descriptions.</li>
+<li>Order Placement: The system should facilitate a straightforward process for placing rental orders, including selecting rental durations, specifying delivery preferences, and making payments securely.</li>
+<li>User Feedback: Buyers need the ability to provide feedback and reviews, fostering a trustworthy community and aiding future purchasing decisions.</li>
+</ul>
+<li>General User Needs:</li>
+<ul>
+<li>User Authentication and Authorization: A secure and user-friendly authentication system is crucial, ensuring that users can access and manage their accounts securely.</li>
+<li>Accessibility and Intuitiveness: The system should be accessible to users with varying levels of technological proficiency, offering an intuitive interface for a positive user experience.</li>
+<li>Notifications: Users should receive timely notifications about order status, communication updates, and other relevant information to stay informed about their transactions.</li>
+</ul>
+<li>Mobile Responsiveness:</li>
+<ul>
+<li>The system should be responsive across various devices, particularly on mobile platforms, to accommodate users who prefer accessing the platform through smartphones and tablets.</li>
+</ul>
+<li>Privacy and Security:</li>
+<ul>
+<li>Robust security measures are imperative to safeguard user data, financial transactions, and ensure the overall privacy of users interacting with the Product Renting System.</li>
+</ul>
+</ol>
+By comprehensively addressing the diverse needs of both sellers and buyers, this section serves as a blueprint for the development team to create a user-centric and feature-rich Product Renting System. This section ensures that the final system aligns closely with the expectations of its end-users, resulting in a more satisfying and effective platform.
+
 
 ## 2.3 **Operating Environment**
 
