@@ -18,7 +18,7 @@
 
 ## 1.2 **Intended Audience**
 
-### Target Audience:
+Target Audience:
 The Software Requirements Specification is designed to cater to a diverse audience involved in the development and utilization of the Product Renting System. The primary stakeholders include software administrators responsible for system management, business analysts (BAs) tasked with understanding and defining business requirements, project managers (PMs) overseeing the development process, developers engaged in coding and implementation, QA/QC engineers ensuring product quality, and end-users comprising both sellers and buyers interacting with the rental platform.
 Additionally, the document addresses the needs of marketing staff responsible for promoting the product renting system, testers responsible for validating system functionality, and potential investors interested in gaining insights into the project's scope and requirements. By considering this comprehensive audience, the Software Requirements Specification aims to effectively communicate the essential details to ensure a shared understanding and successful development of the Product Renting System.
 <ol>
