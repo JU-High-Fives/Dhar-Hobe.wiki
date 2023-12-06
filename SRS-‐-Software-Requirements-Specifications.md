@@ -7,6 +7,7 @@
 # Chapter 1: Introduction
 
 ## 1.1 **Purpose**
+This document is about the software requirements for “Dhar hobe”, a Bangladeshi Online Product Renting System, version 1.0. In our system, individuals have the option to both request the borrowing of categorized products for a specified period and lend out their own items. The system proves mutually beneficial for both parties, as the renter gains income while the rentee saves money by opting for temporary product use instead of purchasing it outright. The mission of this system is to help people and businesses make the most of their stuff, reduce environmental impact by shared consumption, and build a collaborative community that believes in access over ownership. This document aims to give a complete overview of what's needed for the entire product renting system. It outlines the features, performance expectations, limits, and connections necessary for developing, implementing, and maintaining the product renting software. More importantly, it covers the whole system and not just specific parts.
 
    ### 1.1.1 **Subsection example**
 
@@ -107,7 +108,49 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 
 ## 2.1 **User Classes and Characteristics**
 
-    Content for User Classes and Characteristics goes here.
+   In this product renting system, user classes can be distinguished to cater to the specific roles and needs of renters, rentees, and administrators:
+
+
+## User Class: Renters
+
+**Characteristics:**
+- Actively browse the platform to explore products.
+- Engage in the selection process, evaluating various products.
+- Initiate transactions by requesting to borrow specific products, starting the interaction with product owners.
+- Communicate to clarify product details, negotiate terms, and coordinate the borrowing process.
+- Manage accounts, ensuring profiles are up-to-date with accurate information.
+
+
+
+## User Class: Rentees
+
+**Characteristics:**
+- Actively list products on the platform with detailed information, images, and rental terms.
+- Manage availability and status of listed products, marking them as available or unavailable for rent.
+- Engage in communication with potential renters, responding to inquiries, negotiating terms, and coordinating the rental process.
+- Confirm transactions and initiate the rental period once terms are agreed upon.
+- Ensure listed products are in good condition and ready for use during the rental period.
+- Follow through with platform processes for completing transactions, including receiving payment and coordinating product pick-up or delivery.
+- Manage user accounts, keeping profiles updated with accurate information.
+
+---
+
+## User Class: Administrators
+
+**Characteristics:**
+- Have access to comprehensive controls, managing and monitoring all aspects of the product renting system.
+- Manage user accounts, ensuring accuracy, policy compliance, and a secure user base.
+- Handle and resolve issues reported by users, ensuring a seamless experience for all participants.
+- Enforce platform policies, ensuring users adhere to terms of use and ethical guidelines.
+- Implement and manage security measures to safeguard user data, financial transactions, and the overall integrity of the platform.
+- Serve as a central communication hub.
+
+---
+
+Tailoring the system to these user classes ensures that renters and rentees experience a seamless borrowing and lending process, while administrators have the necessary tools to manage and maintain the overall functionality of the platform.
+
+
+Feel free to adjust the formatting based on your specific requirements or preferences!
 
 
 ## 2.2 **User Needs**
