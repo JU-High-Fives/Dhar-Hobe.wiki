@@ -238,9 +238,22 @@ This feature allows users (rentee) to view details of items available for rent, 
 * Users (rentees) shall have the option to click on an item to view detailed information.
 * The system shall display a detailed item page, including additional information, images, and user reviews if available.
 * Users (rentees) shall have the option to navigate back to the catalog or perform other actions from the detailed item page.
-
-
 ### 3.1.6. **Search Item**
+#### 3.1.6.1. **Description and Priority: **
+This feature enables users (rentees) to search for specific items within the platform, considering different product categories. Given its importance in user navigation, it is of high priority.
+#### 3.1.6.2. **Stimulus/Response Sequences:**
+* User (rentee) accesses the system.
+* System displays a search bar.
+* User (rentee) enters search queries, including product categories.
+* System provides search results based on the entered queries, categorized by product types.
+#### 3.1.6.3. **Functional Requirements:**
+* The system shall provide a search functionality with a search bar prominently displayed.
+* Users (rentees) shall be able to enter keywords, names, or other search criteria into the search bar, specifying product categories.
+* The system shall dynamically filter and display search results as the user (rentee) types, categorized by product types.
+* Search results shall include relevant items with images, descriptions, and rental details, organized by product categories.
+* Users (rentees) shall have the option to click on a search result to view detailed information about the item.
+
+
 ### 3.1.7. **Add Items to Cart**
 ### 3.1.8. **Select Return Type**
 ### 3.1.9. **Order Placement**
