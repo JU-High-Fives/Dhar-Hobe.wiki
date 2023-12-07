@@ -255,6 +255,20 @@ This feature enables users (rentees) to search for specific items within the pla
 
 
 ### 3.1.7. **Add Items to Cart**
+####3.1.7.1. **Description and Priority:** 
+This feature allows users (rentees) to add desired items from different product categories to their shopping cart. Given its role in the order placement process, it is of high priority.
+####3.1.7.2. **Stimulus/Response Sequences:**
+* User (rentee) accesses the system.
+* User (rentee) views an item from any product category.
+* User (rentee) clicks on an "Add to Cart" button.
+* System adds the selected item to the user's (rentee’s) shopping cart.
+####3.1.7.3. **Functional Requirements:**
+* The system shall display an "Add to Cart" button on each item's detailed page.
+* Users (rentees) shall have the option to add multiple items from different product categories to their cart.
+* The system shall update the cart in real-time, displaying the total number of items added.
+* Users (rentees) shall have the option to view and edit the contents of their cart before proceeding to checkout.
+* The system shall store the user's cart contents for future sessions.
+
 ### 3.1.8. **Select Return Type**
 ### 3.1.9. **Order Placement**
 ### 3.1.10. **Payment**
