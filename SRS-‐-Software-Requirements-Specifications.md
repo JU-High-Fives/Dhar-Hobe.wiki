@@ -63,6 +63,25 @@ The intended audience of our SRS has been declared in the previous section. In t
 
 
 ## 1.4 **Product Scope**
+The product renting system is like an online shop where people can share things they own with others. It lets you lend your stuff to someone who needs it for a while and also helps you find things to borrow without buying them.
+
+**Purpose:**
+This system is made to help people earn money by renting out things they don't use often. It also helps others find what they need without having to buy it outright.
+
+**Benefits and Objectives:**
+1. **Helping People Make Money:** It allows people to make some extra cash by sharing their things.
+2. **Making Borrowing Easy:** It makes it easy for people to find and borrow things they need for a short time.
+3. **Building Trust:** By letting people give reviews, it helps everyone trust each other more.
+4. **Growing the Marketplace:** By offering many different things to borrow, it makes the system more popular and helps everyone make more money.
+5. **Keeping Up with Changes:** It keeps up with the trend of using things temporarily instead of owning them.
+
+**Alignment with Corporate Goals:**
+This system fits our goals of trying new things, reaching more people, and making sure we give customers what they want. It's a way for us to grow our business by offering a helpful place for people to share things.
+
+**Relating to Business Strategies:**
+By creating this system, we're expanding how we do business. We're trying to make it easy for people to share and borrow things, which is becoming more and more common. This helps us be known for offering new and smart ways of sharing stuff.
+
+---
 
 
 ## 1.5 **Risk Definition**
@@ -175,7 +194,23 @@ The system supports relational and NoSQL databases, including:
 
    
 ## 2.4 **Constraints**
-Content for Constraints goes here.
+1. **Technical Constraints:**
+   - Selection of appropriate frameworks and technologies for secure payment processing and user authentication.
+   - Consideration of scalability as the user base grows.
+
+2. **Time Constraints:**
+   - Development phases with set milestones for feature implementation and testing.
+   - Launch deadline considerations based on market analysis.
+
+3. **Budget Constraints:**
+   - Allocation of resources for development, hosting, and potentially marketing efforts.
+
+4. **Regulatory and Compliance Constraints:**
+   - Compliance with data protection laws, especially regarding user information and payment details.
+   - Consideration of any legal aspects related to rental agreements and liabilities.
+
+5. **Resource Constraints:**
+   - Availability of skilled development resources and their expertise in the required technologies.
 
 ## 2.5 **Assumptions**
 Content for Assumptions goes here.
