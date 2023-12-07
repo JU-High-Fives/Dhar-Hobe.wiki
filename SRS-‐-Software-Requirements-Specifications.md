@@ -221,7 +221,21 @@ Content for Assumptions goes here.
 
 ## 3.1 **Functional Requirements**
 
-    Content for Functional Requirements goes here.
+### 3.1.1. **Register and NID (User) Verification**
+### User Authentication (Login)
+### Review Adding Request
+### Review Return Request
+### View Item
+### Search Item
+### Add Items to Cart
+### Select Return Type
+### Order Placement
+### Payment
+### EMI Subscription
+### Checkout
+### Live Chat with the Renter
+### Send a Return Request
+### Book Delivery Man
 
 ## 3.2 **Non-Functional Requirements**
 
