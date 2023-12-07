@@ -239,7 +239,7 @@ This feature allows users (rentee) to view details of items available for rent, 
 * The system shall display a detailed item page, including additional information, images, and user reviews if available.
 * Users (rentees) shall have the option to navigate back to the catalog or perform other actions from the detailed item page.
 ### 3.1.6. **Search Item**
-#### 3.1.6.1. **Description and Priority: **
+#### 3.1.6.1. **Description and Priority:**
 This feature enables users (rentees) to search for specific items within the platform, considering different product categories. Given its importance in user navigation, it is of high priority.
 #### 3.1.6.2. **Stimulus/Response Sequences:**
 * User (rentee) accesses the system.
