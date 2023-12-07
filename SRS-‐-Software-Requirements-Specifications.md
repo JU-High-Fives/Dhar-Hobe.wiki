@@ -226,6 +226,20 @@ Content for Assumptions goes here.
 ### 3.1.3. **Review Adding Request**
 ### 3.1.4. **Review Return Request**
 ### 3.1.5. **View Item**
+#### 3.1.5.1. **Description and Priority:**
+This feature allows users (rentee) to view details of items available for rent, categorized by product types. Given its importance in user interaction, it is of high priority.
+#### 3.1.5.2. **Stimulus/Response Sequences:**
+* User (rentee) accesses the system.
+* System displays a catalog of available items categorized by product types (electronics, jewelry, clothing, home appliances, gadgets, books, stationaries, furniture etc.).
+* User (rentee) selects a specific category or product type to view detailed information.
+#### 3.1.5.3. **Functional Requirements:**
+* The system shall provide a visually appealing catalog of available items with images, descriptions, and rental details, categorized by product types.
+* Each item listing shall include information such as product name, description, rental price, and availability status.
+* Users (rentees) shall have the option to click on an item to view detailed information.
+* The system shall display a detailed item page, including additional information, images, and user reviews if available.
+* Users (rentees) shall have the option to navigate back to the catalog or perform other actions from the detailed item page.
+
+
 ### 3.1.6. **Search Item**
 ### 3.1.7. **Add Items to Cart**
 ### 3.1.8. **Select Return Type**
