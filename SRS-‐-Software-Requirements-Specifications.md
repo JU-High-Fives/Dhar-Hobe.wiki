@@ -222,20 +222,20 @@ Content for Assumptions goes here.
 ## 3.1 **Functional Requirements**
 
 ### 3.1.1. **Register and NID (User) Verification**
-### User Authentication (Login)
-### Review Adding Request
-### Review Return Request
-### View Item
-### Search Item
-### Add Items to Cart
-### Select Return Type
-### Order Placement
-### Payment
-### EMI Subscription
-### Checkout
-### Live Chat with the Renter
-### Send a Return Request
-### Book Delivery Man
+### 3.1.2. **User Authentication (Login)**
+### 3.1.3. **Review Adding Request**
+### 3.1.4. **Review Return Request**
+### 3.1.5. **View Item**
+### 3.1.6. **Search Item**
+### 3.1.7. **Add Items to Cart**
+### 3.1.8. **Select Return Type**
+### 3.1.9. **Order Placement**
+### 3.1.10. **Payment**
+### 3.1.11. **EMI Subscription**
+### 3.1.12. **Checkout**
+### 3.1.13. **Live Chat with the Renter**
+### 3.1.14. **Send a Return Request**
+### 3.1.15. **Book Delivery Man**
 
 ## 3.2 **Non-Functional Requirements**
 
