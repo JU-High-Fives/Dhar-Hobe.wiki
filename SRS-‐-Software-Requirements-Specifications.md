@@ -13,15 +13,6 @@ This document is about the software requirements for “Dhar hobe”, a Banglade
 ## 1.2 **Intended Audience**
 
 The Software Requirements Specification is designed to cater to a diverse audience involved in the development and utilization of the Product Renting System. The primary stakeholders include:
-* Administrators: responsible for system management
-* Business Analysts (BAs): tasked with understanding and defining business requirements
-* Project Managers (PMs): overseeing the development process
-* Developers: engaged in coding and implementation
-* QA/QC Engineers: ensuring product quality
-* End-users(Renters and Rentees): interacting with the rental platform.
-* Marketing Staff: responsible for promoting the product renting system
-* Testers: responsible for validating system functionality
-* Potential investors: interested in gaining insights into the project's scope and requirements. 
 
 By tailoring information to each group's specific needs, the SRS aims to foster a shared understanding among the diverse stakeholders involved in the development and utilization of the Product Renting System.
 
