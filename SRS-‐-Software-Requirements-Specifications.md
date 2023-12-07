@@ -272,15 +272,17 @@ This feature allows users (rentees) to add desired items from different product 
 * The system shall store the user's cart contents for future sessions.
 
 ### 3.1.8. **Select Return Type**
-3.2.4.1 Description and Priority: 
+#### 3.1.8.1. **Description and Priority:**
 This feature allows users to specify the return time for rented items during the order placement process, considering different product categories. Given its importance in the user's renting experience, it is of high priority.
-3.2.4.2 Stimulus/Response Sequences:
-1.	User (rentee) proceeds to the checkout process.
-2.	System prompts the user to select a return time for each rented item, considering different product categories.
-3.2.4.3 Functional Requirements:
-1.	REQ-1: During the checkout process, the system shall prompt the user (rentee) to specify the return time for each rented item in the cart, considering different product categories.
-2.	REQ-2: Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
-3.	REQ-3: The system shall display the selected return time for each item in the order summary.
+
+#### 3.1.8.2. **Stimulus/Response Sequences:**
+* User (rentee) proceeds to the checkout process.
+* System prompts the user to select a return time for each rented item, considering different product categories.
+
+#### 3.1.8.3. **Functional Requirements:**
+* During the checkout process, the system shall prompt the user (rentee) to specify the return time for each rented item in the cart, considering different product categories.
+* Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
+* The system shall display the selected return time for each item in the order summary.
 
 ### 3.1.9. **Order Placement**
 ### 3.1.10. **Payment**
