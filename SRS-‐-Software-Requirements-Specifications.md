@@ -255,14 +255,16 @@ This feature enables users (rentees) to search for specific items within the pla
 
 
 ### 3.1.7. **Add Items to Cart**
-####3.1.7.1. **Description and Priority:** 
+#### 3.1.7.1. **Description and Priority:** 
 This feature allows users (rentees) to add desired items from different product categories to their shopping cart. Given its role in the order placement process, it is of high priority.
-####3.1.7.2. **Stimulus/Response Sequences:**
+
+#### 3.1.7.2. **Stimulus/Response Sequences:**
 * User (rentee) accesses the system.
 * User (rentee) views an item from any product category.
 * User (rentee) clicks on an "Add to Cart" button.
 * System adds the selected item to the user's (rentee’s) shopping cart.
-####3.1.7.3. **Functional Requirements:**
+
+#### 3.1.7.3. **Functional Requirements:**
 * The system shall display an "Add to Cart" button on each item's detailed page.
 * Users (rentees) shall have the option to add multiple items from different product categories to their cart.
 * The system shall update the cart in real-time, displaying the total number of items added.
@@ -270,6 +272,16 @@ This feature allows users (rentees) to add desired items from different product 
 * The system shall store the user's cart contents for future sessions.
 
 ### 3.1.8. **Select Return Type**
+3.2.4.1 Description and Priority: 
+This feature allows users to specify the return time for rented items during the order placement process, considering different product categories. Given its importance in the user's renting experience, it is of high priority.
+3.2.4.2 Stimulus/Response Sequences:
+1.	User (rentee) proceeds to the checkout process.
+2.	System prompts the user to select a return time for each rented item, considering different product categories.
+3.2.4.3 Functional Requirements:
+1.	REQ-1: During the checkout process, the system shall prompt the user (rentee) to specify the return time for each rented item in the cart, considering different product categories.
+2.	REQ-2: Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
+3.	REQ-3: The system shall display the selected return time for each item in the order summary.
+
 ### 3.1.9. **Order Placement**
 ### 3.1.10. **Payment**
 ### 3.1.11. **EMI Subscription**
