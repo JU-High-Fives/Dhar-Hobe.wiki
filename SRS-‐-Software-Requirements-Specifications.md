@@ -399,7 +399,138 @@ This feature involves checkout, allowing rentees to checkout after successful pa
 ### 3.1.13. **Live Chat with the Renter**
 ### 3.1.14. **Send a Return Request**
 ### 3.1.15. **Book Delivery Man**
+### 3.1.16. **Add an Item**
+
+**Description and Priority:**
+This features involves enable users to add detailed item information, including name, description, and quantity, ensuring effective tracking and management. High priority for fundamental details, such as item name and quantity, to streamline inventory and enhance user understanding.
+
+**Stimulus/Response Sequences:**
+
+* User selects "Add Item" from the menu.
+* System prompts user with a form for item details (name, description, quantity).
+* User enters item details and submits.
+*System validates and confirms the successful addition of the item.
+
+**Functional Requirements:**
+
+* The system shall feature an "Add Item" function accessible to renters.
+
+* Upon selecting "Add Item," the system shall present a form for renters to input details, including name, description, quantity, and rental duration.
+
+* Renters may optionally provide additional information such as category, tags, and upload images for each item.
+
+* The system shall dynamically adjust the item form based on user selections for optional details, ensuring flexibility. 
+
+* Renters shall specify item availability and pricing information during the item addition process.
+
+* The system shall validate entered details and reserve the item for the specified duration upon submission.
+
+* Successful addition of an item shall trigger an update to the inventory, reflecting the newly added item's availability.
+
+* Upon successful addition, the system shall provide a confirmation message along with a summary of rental details.
+
+* The system shall integrate return policy information, allowing renters to specify return conditions during item addition.
+
+* The system shall notify renters of successful item addition,reservation details, and any relevant updates through a notification system
+
+### 3.1.17. **Cancel Items**
+
+**Description and Priority:**
+This feature involves cancel items, allowing renters can easily cancel items for flexibility. Given it is of high priority essential for user control and inventory management. 
+
+**Stimulus/Response Sequences:**
+
+* Renter chooses "Cancel Item" for a reservation.
+
+* System confirms the cancellation promptly.
+
+* Inventory is instantly updated.
+Renter receives a notification confirming
+
+**Functionality Requirements:**
+
+* The system shall feature a "Cancel Item" option accessible to renters.
+
+* Upon selecting "Cancel Item," the system shall present a confirmation prompt to ensure renter intention.
+
+* The system shall promptly update the inventory status to reflect the canceled item's availability.
+
+* The system shall notify the renter of the successful cancellation, providing instant confirmation.
+
+* If applicable, the system shall initiate a prompt refund process based on the cancellation.
+
+* The system shall maintain a history log, recording details of canceled items, including date and reason (if provided by the renter).
+
+### 3.1.18. **Re-available Items**
+
+**Description and Priority:**
+This feature involves re-available items, allowing renters easily mark items as available for rent. Given it is of high priority streamlines inventory management and enhances user control.
+
+**Stimulus/Response Sequences:**
+
+* Renter selects "Make Available" for a rented item.
+
+* System promptly updates the item's availability status.
+
+* Confirmation message signals successful re-availability.
+Inventory reflects the change promptly.
+
+* User receives a notification acknowledging the action.
+
+**Functional Requirements:**
+
+* The system shall provide a "Make Item Available" function accessible to renters.
+* Upon selection, the system shall prompt renters to choose an item for re-availability.
+* The system shall promptly update the inventory status of the selected item, marking it as available for rent.
+* A confirmation message shall be displayed, informing the renter of the successful re-availability of the item.
+* The system shall seamlessly integrate the re-availability feature with the rental history to maintain accurate records.
+* Renters shall receive a notification confirming the successful re-availability of the item.
+* The system shall ensure real-time updates in the item's availability status across the platform.
+* The re-availability feature shall be accessible only for items currently not rented, preventing unintended changes.
+* The system shall maintain an audit trail recording re-availability actions, including date and time.
+* Optionally, the system may include a feedback mechanism for renters to provide reasons for re-availability, aiding in system improvement.
+* These functional requirements define the necessary features and interactions for renters to mark items as available in a product renting system.
+
+### 3.1.19. **Review/Rating  Items**
+
+**Description and Priority:**
+This feature involves review/rating items, allowing renters can easily provide reviews and ratings for rented items. Given it is of high priority essential for feedback collection and enhancing the renting experience.
+
+**Stimulus/Response Sequences:**
+
+* Renter clicks "Review/Rating" for a rented item.
+
+* System displays a user-friendly review form.
+
+* Renter provides a rating and feedback.
+
+* Confirmation message indicates successful submission.
+
+**Functional Requirements:**
+
+* The system shall provide a "Review/Rating" function for renters to evaluate rented items.
+
+* Upon selection, the system shall present a user-friendly review form for renters.
+
+* The system shall allow renters to provide a numerical rating for the rented item.
+
+* Renters shall have the ability to submit textual feedback along with the rating.
+
+* A confirmation message shall be displayed to renters upon successful submission of the review.
+
+* The system shall display the rating alongside the item for future renters to view.
+
+* Renters shall be able to view the textual feedback provided by others for each item.
+
+* The review/rating feature shall be seamlessly integrated with the item details, providing a comprehensive overview.
+
+* The system shall maintain a history of reviews and ratings submitted by renters for each item.
+
+* Optionally, the system may include a moderation mechanism to manage inappropriate or irrelevant reviews.
+
+
 
 ## 3.2 **Non-Functional Requirements**
+
 
     Content for Non-Functional Requirements goes here.
