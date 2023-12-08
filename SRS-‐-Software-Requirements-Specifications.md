@@ -232,31 +232,16 @@ The system supports relational and NoSQL databases, including:
    * Availability of skilled development resources and their expertise in the required technologies.
 
 ## 2.5 **Assumptions**
-The Software Requirement Specification in expectation that users, including both renters and rentees, will actively participate in platform activities, such as browsing, initiating transactions, and managing their accounts. This assumption forms the basis for the seamless borrowing and lending processes envisioned for the Product Renting System.
+The assumptions for our system are:
 
-### 2.5.1 **User Participation**
-Assumes that users (both renters and rentees) will actively engage with the platform, listing products, initiating transactions, and following through with the rental process.
-
-### 2.5.2 **User Proficiency**
-Assumes that both renters and rentees have a basic understanding of online platforms, allowing them to navigate and utilize the system effectively.
-
-### 2.5.3 **Administrator Authority**
-Assumes that administrators have the necessary skills and authority to manage and monitor all aspects of the product renting system, ensuring a secure and compliant user base.
-
-### 2.5.4 **Document Accessibility**
-Assumes that all intended users have access to the SRS and can comprehend its content effectively, fostering a unified understanding of the project.
-
-### 2.5.5 **Document Relevance**
-Assumes that the tailored information in the SRS accurately addresses the specific needs and concerns of each stakeholder group.
-
-### 2.5.6 **Aligned Objectives**
-Assumes that the information provided in the SRS accurately aligns with the objectives and expectations of developers, testers, project managers, stakeholders, and users.
-
-### 2.5.7 **Stakeholder Collaboration**
-Assumes effective collaboration and communication among diverse stakeholders, allowing for a shared understanding of the Software Requirements Specification (SRS).
-
-### 2.5.8 **Consistent Connectivity**
-Assumes that users, both renters and rentees, have consistent and reliable internet connectivity for seamless interaction with the Product Renting System.
+* Assumes that users (both renters and rentees) will actively engage with the platform, listing products, initiating transactions, and following through with the rental process.
+* Assumes that both renters and rentees have a basic understanding of online platforms, allowing them to navigate and utilize the system effectively.
+* Assumes that administrators have the necessary skills and authority to manage and monitor all aspects of the product renting system, ensuring a secure and compliant user base.
+* Assumes that all intended users have access to the SRS and can comprehend its content effectively, fostering a unified understanding of the project.
+* Assumes that the tailored information in the SRS accurately addresses the specific needs and concerns of each stakeholder group.
+* Assumes that the information provided in the SRS accurately aligns with the objectives and expectations of developers, testers, project managers, stakeholders, and users.
+* Assumes effective collaboration and communication among diverse stakeholders, allowing for a shared understanding of the Software Requirements Specification (SRS).
+* Assumes that users, both renters and rentees, have consistent and reliable internet connectivity for seamless interaction with the Product Renting System.
 
 ---
 
@@ -268,46 +253,51 @@ Assumes that users, both renters and rentees, have consistent and reliable inter
 ### 3.1.2. **User Authentication (Login)**
 ### 3.1.3. **Review Adding Request**
 ### 3.1.4. **Review Return Request**
+
 ### 3.1.5. **View Item**
-#### 3.1.5.1. **Description and Priority:**
+**Description and Priority:**
 This feature allows users (rentee) to view details of items available for rent, categorized by product types. Given its importance in user interaction, it is of high priority.
-#### 3.1.5.2. **Stimulus/Response Sequences:**
+
+**Stimulus/Response Sequences:**
 * User (rentee) accesses the system.
 * System displays a catalog of available items categorized by product types (electronics, jewelry, clothing, home appliances, gadgets, books, stationaries, furniture etc.).
 * User (rentee) selects a specific category or product type to view detailed information.
-#### 3.1.5.3. **Functional Requirements:**
+
+**Functional Requirements:**
 * The system shall provide a visually appealing catalog of available items with images, descriptions, and rental details, categorized by product types.
 * Each item listing shall include information such as product name, description, rental price, and availability status.
 * Users (rentees) shall have the option to click on an item to view detailed information.
 * The system shall display a detailed item page, including additional information, images, and user reviews if available.
 * Users (rentees) shall have the option to navigate back to the catalog or perform other actions from the detailed item page.
+
 ### 3.1.6. **Search Item**
-#### 3.1.6.1. **Description and Priority:**
+**Description and Priority:**
 This feature enables users (rentees) to search for specific items within the platform, considering different product categories. Given its importance in user navigation, it is of high priority.
-#### 3.1.6.2. **Stimulus/Response Sequences:**
+
+**Stimulus/Response Sequences:**
 * User (rentee) accesses the system.
 * System displays a search bar.
 * User (rentee) enters search queries, including product categories.
 * System provides search results based on the entered queries, categorized by product types.
-#### 3.1.6.3. **Functional Requirements:**
+
+**Functional Requirements:**
 * The system shall provide a search functionality with a search bar prominently displayed.
 * Users (rentees) shall be able to enter keywords, names, or other search criteria into the search bar, specifying product categories.
 * The system shall dynamically filter and display search results as the user (rentee) types, categorized by product types.
 * Search results shall include relevant items with images, descriptions, and rental details, organized by product categories.
 * Users (rentees) shall have the option to click on a search result to view detailed information about the item.
 
-
-### 3.1.7. **Add Items to Cart**
-#### 3.1.7.1. **Description and Priority:** 
+### 3.1.7 **Add Items to Cart**
+**Description and Priority:** 
 This feature allows users (rentees) to add desired items from different product categories to their shopping cart. Given its role in the order placement process, it is of high priority.
 
-#### 3.1.7.2. **Stimulus/Response Sequences:**
+**Stimulus/Response Sequences:**
 * User (rentee) accesses the system.
 * User (rentee) views an item from any product category.
 * User (rentee) clicks on an "Add to Cart" button.
 * System adds the selected item to the user's (rentee’s) shopping cart.
 
-#### 3.1.7.3. **Functional Requirements:**
+**Functional Requirements:**
 * The system shall display an "Add to Cart" button on each item's detailed page.
 * Users (rentees) shall have the option to add multiple items from different product categories to their cart.
 * The system shall update the cart in real-time, displaying the total number of items added.
@@ -315,22 +305,97 @@ This feature allows users (rentees) to add desired items from different product 
 * The system shall store the user's cart contents for future sessions.
 
 ### 3.1.8. **Select Return Type**
-#### 3.1.8.1. **Description and Priority:**
+**Description and Priority:**
 This feature allows users to specify the return time for rented items during the order placement process, considering different product categories. Given its importance in the user's renting experience, it is of high priority.
 
-#### 3.1.8.2. **Stimulus/Response Sequences:**
+**Stimulus/Response Sequences:**
 * User (rentee) proceeds to the checkout process.
 * System prompts the user to select a return time for each rented item, considering different product categories.
 
-#### 3.1.8.3. **Functional Requirements:**
+**Functional Requirements:**
 * During the checkout process, the system shall prompt the user (rentee) to specify the return time for each rented item in the cart, considering different product categories.
 * Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
 * The system shall display the selected return time for each item in the order summary.
 
 ### 3.1.9. **Order Placement**
+**Description and Priority:**
+This feature involves order placement, allowing rentees to place an order containing the items that they have selected and already added to cart. Given its fundamental role in user interaction, it is of high priority. 
+
+**Stimulus/Response Sequences:**
+* The rentee clicks on the “Place your order” button.
+* The system prompts for the location form and Google Maps option.
+* The rentee fills up the form or chooses from the map and selects the “Go” button.
+* There will be also a back button.
+
+**Functional Requirements:**
+* The system shall provide the cart containing the list of items selected and below this a “Place your order” button.
+* The system shall prompt a location selection form and Google Maps option.
+* After entering a valid location, the “Go” button will be enabled.
+* If the rentee clicks on the back button, the system shall go to the cart page.
+* If the location is not valid there will be an alert for entering a valid location.
+* After clicking the Go button the system will redirect to the payment page.
+
 ### 3.1.10. **Payment**
+**Description and Priority:**
+This feature involves payment selection, allowing rentees to provide their payment credentials to place an order. Given its fundamental role in user interaction, it is of high priority. 
+
+**Stimulus/Response Sequences:**
+* The rentee selects an option from three: Monthly payment, Advance payment, and EMI subscription.
+* Based on selection, there will be a payment form.
+* The rentee needs to fill that form.
+* After payment, the rentee will checkout.
+* There will be corresponding back buttons.
+
+**Functional Requirements:**
+* The system will show the total cost statistics.
+* Below that the system shall provide three options: Monthly payment, Advance payment, and EMI subscription.
+* In monthly payment selection, the system will show a Credit Card credentials form. The rentee needs to fill those credentials.
+* If credentials are all okay the Checkout button will be enabled.
+* If credentials are not valid, the system will provide an alert for reentering correct credentials.
+* If advance payment is selected the system will provide option for selecting bKash, Nagad, Rocket etc. Then a form for bKash/Nagad/Rocket number.
+* If the rentee provides a valid number the Go button will be enabled. 
+* If the rentee selects Go button then the system will be redirected to bKash/Nagad/Rocket payment section with the payment amount.
+* If the payment is successful, the system will be redirected to this page and the Checkout button will be enabled.
+* If the payment is not successful, system will show an alert.
+* If the EMI subscription option is selected, then the system will redirected to EMI subscription page.
+* If the EMI subscription returns successfully then the Checkout button will be enabled.
+* If back button is selected, then the system will go to the previous page.
+
 ### 3.1.11. **EMI Subscription**
+**Description and Priority:**
+This feature involves EMI subscription, allowing rentees to see their selected product’s subscription rate and select an option to pay later. Given its fundamental role in user interaction, it is of high priority.
+
+**Stimulus/Response Sequences:**
+* The rentee can see the corresponding subscription rates for their products.
+* The rentee can also select time interval for EMI. Based on this the amount will be changed.
+* The rentee fills up a form for EMI payment and selects Go button.
+* After this the rentee will checkout.
+* There will be corresponding back buttons.
+
+**Functional Requirements:**
+* The system will show the subscription rate of the selected product on 7days interval.
+* Below that the system shall provide 4 EMI time interval options that are: 7days, 14days, 21days, and 30days.
+* If different time interval is selected the system will calculate the subscription rates based on this and will be shown.
+* The system will also show the total amount for payment.
+* Below that the system will provide a form form Credit Card credentials. The rentee needs to fill those credentials.
+* If credentials are all okay the Go button will be enabled.
+* If credentials are not valid, the system will provide an alert for reentering correct credentials.
+* If the rentee selects Go button then the system will be redirected to payment page.
+* If back button is selected, then the system will go to the previous page.
+
 ### 3.1.12. **Checkout**
+**Description and Priority:**
+This feature involves checkout, allowing rentees to checkout after successful payment. Given its fundamental role in user interaction, it is of middle priority.
+
+**Stimulus/Response Sequences:**
+* The rentee clicks on the Checkout button.
+
+**Functional Requirements:**
+* If Checkout button is enabled and the rentee clicks on that then the system will show a message popup that “Your order has been placed successfully!”
+* Below that there will be a button “Go to homepage”
+* If the rentee clicks on that then the system will be redirected to the homepage.
+
+
 ### 3.1.13. **Live Chat with the Renter**
 ### 3.1.14. **Send a Return Request**
 ### 3.1.15. **Book Delivery Man**
