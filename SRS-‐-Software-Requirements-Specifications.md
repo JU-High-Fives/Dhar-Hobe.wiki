@@ -496,15 +496,15 @@ This feature involves checkout, allowing rentees to checkout after successful pa
 
 
 ### 3.1.13. **Live Chat with the Renter**
-### Description and Priority
+**Description and Priority:**
 This feature involves real-time communication between the renter and the user. It is of high priority.
 
-### Stimulus/Response Sequences
+**Stimulus/Response Sequences:**
 * User initiates chat.
 * System connects to the renter.
 * Live chat interface opens.
 
-### Functional Requirements
+**Functional Requirements:**
 * Implement a chat interface accessible to the user and the renter.
 * Provide real-time messaging capabilities with text, emojis, and file sharing.
 * Notify users and renters about new messages and display message history.
@@ -512,14 +512,14 @@ This feature involves real-time communication between the renter and the user. I
 * Implement a blocking/reporting feature for inappropriate behavior.
 
 ### 3.1.14. **Send a Return Request**
-### Description and Priority
+**Description and Priority:**
 This feature enables users to initiate return requests for rented items. It is of high priority.
 
-### Stimulus/Response Sequences
+**Stimulus/Response Sequences:**
 * User selects item for return.
 * Initiates return process.
 
-### Functional Requirements
+**Functional Requirements:**
 * Allow users to select rented items they want to return.
 * Provide a return request form with fields for reason, condition, and return date.
 * Enable submission of the return request form.
@@ -527,14 +527,14 @@ This feature enables users to initiate return requests for rented items. It is o
 * Allow cancellation of the return request if not yet approved.
 
 ### 3.1.15. **Book Delivery Man**
-### Description and Priority
+**Description and Priority:**
 This feature allows users to request a delivery person for item pickup or drop-off. It is of high priority.
 
-### Stimulus/Response Sequences
+**Stimulus/Response Sequences:**
 * User selects delivery service.
 * Specifies pickup/drop-off location and time.
 
-### Functional Requirements
+**Functional Requirements:**
 * Offer options for delivery services with details (if available).
 * Provide forms to input pickup/drop-off location, date, and time.
 * Enable booking confirmation after providing necessary details.
