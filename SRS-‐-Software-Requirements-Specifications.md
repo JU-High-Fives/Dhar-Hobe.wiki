@@ -249,10 +249,109 @@ The assumptions for our system are:
 
 ## 3.1 **Functional Requirements**
 
-### 3.1.1. **Register and NID (User) Verification**
+### 3.1.1 Register and NID (User) Verification
+
+**Description and Priority**
+
+This feature involves user verification, allowing access to the system after the admin has verified the NID photo and user information within 72 hours. Given its fundamental role in system access, it is of high priority. Priority components are rated as follows: benefit (8), penalty (4), cost (9), and risk (7).
+
+**Stimulus/Response Sequences**
+
+- User accesses the system.
+- System prompts for the register form.
+- User fills out the form and submits.
+- System shows a **Terms and Conditions** form.
+- If the User clicks on **"I Agree"**, the System passes the registration information to the admin panel.
+- User waits for a maximum of 72 hours.
+- If the admin approves after manually checking all the information, the system sends a verification email to the user requesting to click on the verification link.
+- User clicks the link.
+- System redirects the user to the login page.
+- If the admin disapproves the registered user, the system will also send a link saying there is something wrong with the provided information (e.g., invalid NID, no locatable address is found, etc.).
+- If the User clicks on **"I do not Agree"** in Terms and Conditions, the system will again redirect them to the register page.
+
+**Functional Requirements**
+
+- **REQ-1:** The system shall provide a form including fields for username, password, email, address, phone number, and NID photo.
+- **REQ-2:** The NID verification process should involve the admin verifying the NID photo and user information within a specified time frame (e.g., 72 hours), TBD (To be Determined).
+- **REQ-3:** The system shall provide specified criteria for the password (e.g., minimum length, inclusion of uppercase and lowercase letters, numbers, and special characters) to ensure security.
+- **REQ-4:** The system shall validate that the chosen username is unique, and if a duplicate is detected, the user will be prompted to choose a different username.
+- **REQ-5:** The confirmation message should include relevant details, such as a confirmation code or link, and provide instructions on the next steps.
+
+- **REQ-6:** The system shall securely store and manage user information, including NID-related data, in compliance with data protection and privacy regulations.
+
+- **REQ-7:** In case of unsuccessful NID verification, the system shall provide clear instructions to users on the necessary actions to rectify the issue.
+
 ### 3.1.2. **User Authentication (Login)**
+**Description and Priority**
+
+This feature involves user authentication, allowing users to log in within the system. Given its fundamental role in user interaction, it is of high priority. Priority components are rated as follows: benefit (8), penalty (3), cost (5), and risk (7).
+
+**Stimulus/Response Sequences**
+
+- User accesses the system.
+- System prompts for login credentials.
+- User enters valid credentials.
+- System validates credentials and grants access.
+- If credentials are invalid, the system displays an error message.
+
+**Functional Requirements**
+
+- **REQ-1:** The system shall provide a user interface for login, requesting a username and password.
+- **REQ-2:** The system shall validate entered credentials against stored user data.
+- **REQ-3:** Upon successful login, the system shall grant access to the user, providing appropriate permissions.
+- **REQ-4:** If login fails, the system shall display an error message.
+- **REQ-5:** The system shall encrypt and securely store user passwords.
+- **REQ-6:** Users shall have the option to register for a new account.
 ### 3.1.3. **Review Adding Request**
+**Description and Priority**
+
+This feature involves the process of adding a product for rent by a user (renter) and the subsequent review by the admin. Given its significance in managing product listings, it is of high priority. Priority components are rated as follows: benefit (7), penalty (3), cost (8), and risk (6).
+
+**Stimulus/Response Sequences**
+
+- Renter accesses the system.
+- System prompts for the "Add Product for Rent" form.
+- Renter fills out the form and submits the product details.
+- System displays a summary of the product details and requests confirmation.
+- If the renter confirms, the system sends the product information to the admin panel for review.
+- Admin reviews the product details within a specified time frame (e.g., 24 hours).
+- If approved, the system sends a confirmation email to the renter.
+- If disapproved, the system sends a notification to the user, indicating the reason for disapproval.
+
+**Functional Requirements**
+
+- **REQ-1:** The system shall provide an "Add Product for Rent" form, including fields for product details, images, and rental terms.
+- **REQ-2:** The admin shall review the product information within a specified time frame (e.g., 24 hours), TBD (To be Determined).
+- **REQ-3:** The system shall notify the user of the approval or disapproval status of the added product.
+- **REQ-4:** The system shall enforce criteria for product details, images, and rental terms to ensure completeness and clarity during the review process.
+- **REQ-5:** The system shall maintain a log of all product addition requests and their review statuses.
+- **REQ-6:** In the case of disapproval, the admin should have the option to provide specific feedback or comments to guide the user in making necessary adjustments.
 ### 3.1.4. **Review Return Request**
+**Description and Priority**
+
+This feature involves the process of an admin reviewing a product return request submitted by a rentee. Given its significance in managing product returns, it is of high priority. Priority components are rated as follows: benefit (7), penalty (3), cost (8), and risk (6).
+
+**Stimulus/Response Sequences**
+
+- Admin accesses the system.
+- System displays a list of pending product return requests.
+- Admin selects a specific return request for review.
+- System presents detailed information about the return request.
+- Admin evaluates the information and decides to approve or disapprove the return request.
+- If approved, the system verifies the initial payment made, considering both bKash or credit card and EMI methods.
+- The system notifies both the renter and rentee, acknowledging the return approval and proceed with hiring delivery man.
+- The system processes any necessary refunds promptly.
+- If disapproved, the system sends a notification to the rentee, indicating the reason for disapproval.
+
+**Functional Requirements**
+
+- **REQ-1:** The system shall provide an admin interface to access and review pending product return requests.
+- **REQ-2:** The admin shall be able to view detailed information about each return request.
+- **REQ-3:** If approved, the system shall verify the initial payment made, considering both bKash or credit card and EMI methods.
+- **REQ-4:** The system shall update the rentee, acknowledging the return approval.
+- **REQ-5:** The system shall maintain a log of all product return requests and their review statuses for auditing purposes.
+- **REQ-6:** In the case of disapproval, the admin should have the option to provide specific feedback or comments to guide the rentee in making necessary adjustments.
+- **REQ-7:** The system shall handle the return process, including updating product availability and processing any financial transactions (e.g., refunds or additional charges).
 
 ### 3.1.5. **View Item**
 **Description and Priority:**
