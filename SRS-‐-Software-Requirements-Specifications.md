@@ -69,11 +69,11 @@ The product renting system is like an online shop where people can share things 
 This system is made to help people earn money by renting out things they don't use often. It also helps others find what they need without having to buy it outright.
 
 ### 1.4.2 **Benefits and Objectives:**
-1. **Helping People Make Money:** It allows people to make some extra cash by sharing their things.
-2. **Making Borrowing Easy:** It makes it easy for people to find and borrow things they need for a short time.
-3. **Building Trust:** By letting people give reviews, it helps everyone trust each other more.
-4. **Growing the Marketplace:** By offering many different things to borrow, it makes the system more popular and helps everyone make more money.
-5. **Keeping Up with Changes:** It keeps up with the trend of using things temporarily instead of owning them.
+* Helping People Make Money: It allows people to make some extra cash by sharing their things.
+* Making Borrowing Easy: It makes it easy for people to find and borrow things they need for a short time.
+* Building Trust: By letting people give reviews, it helps everyone trust each other more.
+* Growing the Marketplace: By offering many different things to borrow, it makes the system more popular and helps everyone make more money.
+* Keeping Up with Changes: It keeps up with the trend of using things temporarily instead of owning them.
 
 ### 1.4.3 **Alignment with Corporate Goals:**
 This system fits our goals of trying new things, reaching more people, and making sure we give customers what they want. It's a way for us to grow our business by offering a helpful place for people to share things.
@@ -81,11 +81,30 @@ This system fits our goals of trying new things, reaching more people, and makin
 ### 1.4.4 **Relating to Business Strategies:**
 By creating this system, we're expanding how we do business. We're trying to make it easy for people to share and borrow things, which is becoming more and more common. This helps us be known for offering new and smart ways of sharing stuff.
 
----
-
 
 ## 1.5 **Risk Definition**
+The Software Requirement Specification of risk in potential that users (both renters and rentees) may not fully adhere to platform policies, terms of use, or ethical guidelines. This non-compliance could lead to issues reported to administrators, impacting the seamless experience intended for all participants and potentially compromising the overall integrity of the Product Renting System.
 
+### 1.5.1 **User Inactivity**
+Risk that users (both renters and rentees) may not actively participate, potentially affecting the collaborative community-building aspect and the overall success of the platform.
+
+### 1.5.2 **Administrator Workload**
+Risk that administrators may face a high workload, especially in handling user issues and enforcing policies, potentially impacting the seamless experience for participants.
+
+### 1.5.3 **Communication Breakdown**
+Risk that stakeholders may interpret the SRS differently, potentially leading to misalignment in project understanding and objectives.
+
+### 1.5.4 **Limited User Reference**
+Risk that users may not refer to the SRS directly, potentially resulting in a disconnect between their expectations and the delivered system.
+
+### 1.5.5 **Changes in Project Scope**
+Risk that unforeseen changes in project scope and requirements may not be promptly reflected in the SRS, leading to potential misguidance for developers, testers, and project managers.
+
+### 1.5.6 **Changing Stakeholder Needs**
+Risk that evolving stakeholder needs and priorities may not be adequately reflected in the initially tailored SRS, requiring ongoing communication and updates.
+
+### 1.5.7 **Security Vulnerabilities**
+Risk that potential security vulnerabilities may arise, posing a threat to user data, financial transactions, and the overall integrity of the platform, necessitating robust security measures.
 
 ---
 
@@ -97,32 +116,32 @@ In this product renting system, user classes can be distinguished to cater to th
 ### 2.1.1 User Class: Renters
 
 **Characteristics:**
-- Actively browse the platform to explore products.
-- Engage in the selection process, evaluating various products.
-- Initiate transactions by requesting to borrow specific products, starting the interaction with product owners.
-- Communicate to clarify product details, negotiate terms, and coordinate the borrowing process.
-- Manage accounts, ensuring profiles are up-to-date with accurate information.
+* Actively browse the platform to explore products.
+* Engage in the selection process, evaluating various products.
+* Initiate transactions by requesting to borrow specific products, starting the interaction with product owners.
+* Communicate to clarify product details, negotiate terms, and coordinate the borrowing process.
+* Manage accounts, ensuring profiles are up-to-date with accurate information.
 
 ### 2.1.2 User Class: Rentees
 
 **Characteristics:**
-- Actively list products on the platform with detailed information, images, and rental terms.
-- Manage availability and status of listed products, marking them as available or unavailable for rent.
-- Engage in communication with potential renters, responding to inquiries, negotiating terms, and coordinating the rental process.
-- Confirm transactions and initiate the rental period once terms are agreed upon.
-- Ensure listed products are in good condition and ready for use during the rental period.
-- Follow through with platform processes for completing transactions, including receiving payment and coordinating product pick-up or delivery.
-- Manage user accounts, keeping profiles updated with accurate information.
+* Actively list products on the platform with detailed information, images, and rental terms.
+* Manage availability and status of listed products, marking them as available or unavailable for rent.
+* Engage in communication with potential renters, responding to inquiries, negotiating terms, and coordinating the rental process.
+* Confirm transactions and initiate the rental period once terms are agreed upon.
+* Ensure listed products are in good condition and ready for use during the rental period.
+* Follow through with platform processes for completing transactions, including receiving payment and coordinating product pick-up or delivery.
+* Manage user accounts, keeping profiles updated with accurate information.
 
 ### 2.1.3 User Class: Administrators
 
 **Characteristics:**
-- Have access to comprehensive controls, managing and monitoring all aspects of the product renting system.
-- Manage user accounts, ensuring accuracy, policy compliance, and a secure user base.
-- Handle and resolve issues reported by users, ensuring a seamless experience for all participants.
-- Enforce platform policies, ensuring users adhere to terms of use and ethical guidelines.
-- Implement and manage security measures to safeguard user data, financial transactions, and the overall integrity of the platform.
-- Serve as a central communication hub.
+* Have access to comprehensive controls, managing and monitoring all aspects of the product renting system.
+* Manage user accounts, ensuring accuracy, policy compliance, and a secure user base.
+* Handle and resolve issues reported by users, ensuring a seamless experience for all participants.
+* Enforce platform policies, ensuring users adhere to terms of use and ethical guidelines.
+* Implement and manage security measures to safeguard user data, financial transactions, and the overall integrity of the platform.
+* Serve as a central communication hub.
 
 Tailoring the system to these user classes ensures that renters and rentees experience a seamless borrowing and lending process, while administrators have the necessary tools to manage and maintain the overall functionality of the platform.
 
@@ -194,26 +213,50 @@ The system supports relational and NoSQL databases, including:
 
    
 ## 2.4 **Constraints**
-1. **Technical Constraints:**
-   - Selection of appropriate frameworks and technologies for secure payment processing and user authentication.
-   - Consideration of scalability as the user base grows.
+### 2.4.1 **Technical Constraints:**
+   * Selection of appropriate frameworks and technologies for secure payment processing and user authentication.
+   * Consideration of scalability as the user base grows.
 
-2. **Time Constraints:**
-   - Development phases with set milestones for feature implementation and testing.
-   - Launch deadline considerations based on market analysis.
+### 2.4.2 **Time Constraints:**
+   * Development phases with set milestones for feature implementation and testing.
+   * Launch deadline considerations based on market analysis.
 
-3. **Budget Constraints:**
-   - Allocation of resources for development, hosting, and potentially marketing efforts.
+### 2.4.3 **Budget Constraints:**
+   * Allocation of resources for development, hosting, and potentially marketing efforts.
 
-4. **Regulatory and Compliance Constraints:**
-   - Compliance with data protection laws, especially regarding user information and payment details.
-   - Consideration of any legal aspects related to rental agreements and liabilities.
+### 2.4.4 **Regulatory and Compliance Constraints:**
+   * Compliance with data protection laws, especially regarding user information and payment details.
+   * Consideration of any legal aspects related to rental agreements and liabilities.
 
-5. **Resource Constraints:**
-   - Availability of skilled development resources and their expertise in the required technologies.
+### 2.4.5 **Resource Constraints:**
+   * Availability of skilled development resources and their expertise in the required technologies.
 
 ## 2.5 **Assumptions**
-Content for Assumptions goes here.
+The Software Requirement Specification in expectation that users, including both renters and rentees, will actively participate in platform activities, such as browsing, initiating transactions, and managing their accounts. This assumption forms the basis for the seamless borrowing and lending processes envisioned for the Product Renting System.
+
+### 2.5.1 **User Participation**
+Assumes that users (both renters and rentees) will actively engage with the platform, listing products, initiating transactions, and following through with the rental process.
+
+### 2.5.2 **User Proficiency**
+Assumes that both renters and rentees have a basic understanding of online platforms, allowing them to navigate and utilize the system effectively.
+
+### 2.5.3 **Administrator Authority**
+Assumes that administrators have the necessary skills and authority to manage and monitor all aspects of the product renting system, ensuring a secure and compliant user base.
+
+### 2.5.4 **Document Accessibility**
+Assumes that all intended users have access to the SRS and can comprehend its content effectively, fostering a unified understanding of the project.
+
+### 2.5.5 **Document Relevance**
+Assumes that the tailored information in the SRS accurately addresses the specific needs and concerns of each stakeholder group.
+
+### 2.5.6 **Aligned Objectives**
+Assumes that the information provided in the SRS accurately aligns with the objectives and expectations of developers, testers, project managers, stakeholders, and users.
+
+### 2.5.7 **Stakeholder Collaboration**
+Assumes effective collaboration and communication among diverse stakeholders, allowing for a shared understanding of the Software Requirements Specification (SRS).
+
+### 2.5.8 **Consistent Connectivity**
+Assumes that users, both renters and rentees, have consistent and reliable internet connectivity for seamless interaction with the Product Renting System.
 
 ---
 
