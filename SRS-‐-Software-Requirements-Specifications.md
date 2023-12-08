@@ -631,5 +631,33 @@ This feature involves review/rating items, allowing renters can easily provide r
 
 ## 3.2 **Non-Functional Requirements**
 
+### 3.2.1 **Performance Requirements**
 
-    Content for Non-Functional Requirements goes here.
+- **Response Time:** The system should respond to user actions within 2 seconds under normal operating conditions to ensure a responsive user experience.
+  
+- **Scalability:** The system must be scalable to handle a 20% increase in concurrent users during peak times without significant degradation in performance.
+
+### 3.2.2 **Safety Requirements**
+
+- **User Data Protection:** The system must implement robust measures to ensure the confidentiality and integrity of user data to prevent unauthorized access or data breaches.
+    
+- **Transaction Integrity:** In the event of a system failure or interruption, the system should have mechanisms in place to recover and maintain the integrity of ongoing transactions.
+
+### 3.2.3 **Security Requirements**
+
+- **User Authentication:** Users must undergo secure authentication processes, including multi-factor authentication, to ensure the security of user accounts.
+    
+- **Data Encryption:** All sensitive user data, including personal information and financial transactions, must be encrypted during transmission and storage.
+
+### 3.2.4 **Software Quality Attributes**
+
+- **Usability:** The system should provide an intuitive and user-friendly interface, with at least a 90% satisfaction rate in user feedback surveys.
+    
+- **Reliability:** The system should have a 99.99% uptime, ensuring reliable access for users at all times.
+
+### 3.2.5 **Business Rules**
+
+- **Rental Eligibility:** Only registered users with approved NID verification are eligible to rent products through the system.
+    
+- **Return Process:** The system must enforce a standardized process for product returns, including admin approval and confirmation to ensure consistency and accountability.
+
