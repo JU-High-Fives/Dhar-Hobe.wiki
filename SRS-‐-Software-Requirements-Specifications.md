@@ -416,84 +416,57 @@ This feature allows users to specify the return time for rented items during the
 * Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
 * The system shall display the selected return time for each item in the order summary.
 
-### 3.1.9. **Order Placement**
-**Description and Priority:**
-This feature involves order placement, allowing rentees to place an order containing the items that they have selected and already added to cart. Given its fundamental role in user interaction, it is of high priority. 
+### 3.1.9. **Order Placement and Cancellation**
+As a rentee, we can place an order for our selected products that are already added to the cart. Also, we can cancel an order.
 
-**Stimulus/Response Sequences:**
-* The rentee clicks on the “Place your order” button.
+**Success**
 * The system prompts for the location form and Google Maps option.
-* The rentee fills up the form or chooses from the map and selects the “Go” button.
-* There will be also a back button.
+* If the location is valid, we can go to the next page.
+* If the order cancellation is requested before shipment, then the order canceling confirmation will be sent.
 
-**Functional Requirements:**
-* The system shall provide the cart containing the list of items selected and below this a “Place your order” button.
-* The system shall prompt a location selection form and Google Maps option.
-* After entering a valid location, the “Go” button will be enabled.
-* If the rentee clicks on the back button, the system shall go to the cart page.
-* If the location is not valid there will be an alert for entering a valid location.
-* After clicking the Go button the system will redirect to the payment page.
+**Failure**
+* If no items are added to the cart, alert: "No products selected!"
+* If the location is not valid, alert: "Please enter a valid location."
+* If the network is poor, the Google Maps option will be unavailable or take some time to render.
+* If the order is already shipped, alert: "Your order can not be canceled."
 
 ### 3.1.10. **Payment**
-**Description and Priority:**
-This feature involves payment selection, allowing rentees to provide their payment credentials to place an order. Given its fundamental role in user interaction, it is of high priority. 
+As a rentee, we have to pay a bill for our order to be confirmed. We can make payment through three options: Monthly payment, Advance payment, and EMI subscription.
 
-**Stimulus/Response Sequences:**
-* The rentee selects an option from three: Monthly payment, Advance payment, and EMI subscription.
-* Based on selection, there will be a payment form.
-* The rentee needs to fill that form.
-* After payment, the rentee will checkout.
-* There will be corresponding back buttons.
+**Success**
+* If the monthly payment is done then, by the end of every month there will be a message sent: "Please make your monthly payment."
+* If the EMI subscription option is selected, then the system will redirected to EMI subscription page. 
+* If initial or advance payment is done then send a message: "Your payment is done!".
+* After payment, we will checkout.
 
-**Functional Requirements:**
-* The system will show the total cost statistics.
-* Below that the system shall provide three options: Monthly payment, Advance payment, and EMI subscription.
-* In monthly payment selection, the system will show a Credit Card credentials form. The rentee needs to fill those credentials.
-* If credentials are all okay the Checkout button will be enabled.
+**Failure**
 * If credentials are not valid, the system will provide an alert for reentering correct credentials.
-* If advance payment is selected the system will provide option for selecting bKash, Nagad, Rocket etc. Then a form for bKash/Nagad/Rocket number.
-* If the rentee provides a valid number the Go button will be enabled. 
-* If the rentee selects Go button then the system will be redirected to bKash/Nagad/Rocket payment section with the payment amount.
-* If the payment is successful, the system will be redirected to this page and the Checkout button will be enabled.
-* If the payment is not successful, system will show an alert.
-* If the EMI subscription option is selected, then the system will redirected to EMI subscription page.
-* If the EMI subscription returns successfully then the Checkout button will be enabled.
-* If back button is selected, then the system will go to the previous page.
+* If the network is poor, then for advance payment third-party app can take some time to be rendered.
+* If the payment amount is not valid or enough make an alert.
+* If payment is not completed, the rentee can not checkout.
+* If the back button is selected, then the system will go to the previous page.
 
 ### 3.1.11. **EMI Subscription**
-**Description and Priority:**
-This feature involves EMI subscription, allowing rentees to see their selected product’s subscription rate and select an option to pay later. Given its fundamental role in user interaction, it is of high priority.
+As a rentee, we can subscribe a product and make payment for that product based on different time intervals.\\
 
-**Stimulus/Response Sequences:**
-* The rentee can see the corresponding subscription rates for their products.
-* The rentee can also select time interval for EMI. Based on this the amount will be changed.
-* The rentee fills up a form for EMI payment and selects Go button.
-* After this the rentee will checkout.
-* There will be corresponding back buttons.
+**Success**
+* By the end of every time interval, send a notification for payment.
+* If EMI subscription is successful, the user can checkout.
 
-**Functional Requirements:**
-* The system will show the subscription rate of the selected product on 7days interval.
-* Below that the system shall provide 4 EMI time interval options that are: 7days, 14days, 21days, and 30days.
-* If different time interval is selected the system will calculate the subscription rates based on this and will be shown.
-* The system will also show the total amount for payment.
-* Below that the system will provide a form form Credit Card credentials. The rentee needs to fill those credentials.
-* If credentials are all okay the Go button will be enabled.
-* If credentials are not valid, the system will provide an alert for reentering correct credentials.
-* If the rentee selects Go button then the system will be redirected to payment page.
-* If back button is selected, then the system will go to the previous page.
+**Failure**
+* If EMI subscription is not completed successfully, user can not checkout.
+* If any item can not be subscribed then, the rentee have to select another payment method.
 
 ### 3.1.12. **Checkout**
-**Description and Priority:**
-This feature involves checkout, allowing rentees to checkout after successful payment. Given its fundamental role in user interaction, it is of middle priority.
+As a rentee, we can checkout after completing our payment.
 
-**Stimulus/Response Sequences:**
-* The rentee clicks on the Checkout button.
+**Success**
+* The system will show a message popup that “Your order has been placed successfully!”
+* Then the renter can go to the homepage.
+* Hire a delivery man to deliver the order.
 
-**Functional Requirements:**
-* If Checkout button is enabled and the rentee clicks on that then the system will show a message popup that “Your order has been placed successfully!”
-* Below that there will be a button “Go to homepage”
-* If the rentee clicks on that then the system will be redirected to the homepage.
-
+**Failure**
+* If network issues arise, redirect to the homepage automatically.
 
 ### 3.1.13. **Live Chat with the Renter**
 **Description and Priority:**
