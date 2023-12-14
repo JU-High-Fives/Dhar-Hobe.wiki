@@ -422,51 +422,131 @@ As a rentee, we can checkout after completing our payment.
 **Failure**
 * If network issues arise, redirect to the homepage automatically.
 
-### 3.1.13. **Live Chat with the Renter**
-**Description and Priority:**
-This feature involves real-time communication between the renter and the user. It is of high priority.
+## Live Chat
 
-**Stimulus/Response Sequences:**
-* User initiates chat.
-* System connects to the renter.
-* Live chat interface opens.
+### As a
+Registered user (Renter or Rentee)
 
-**Functional Requirements:**
-* Implement a chat interface accessible to the user and the renter.
-* Provide real-time messaging capabilities with text, emojis, and file sharing.
-* Notify users and renters about new messages and display message history.
-* Enable both parties to end the chat session when desired.
-* Implement a blocking/reporting feature for inappropriate behavior.
+### I want
+To engage in live chat with the renter
 
-### 3.1.14. **Send a Return Request**
-**Description and Priority:**
-This feature enables users to initiate return requests for rented items. It is of high priority.
+### So that
+I can directly communicate and address queries or concerns in real-time.
 
-**Stimulus/Response Sequences:**
-* User selects item for return.
-* Initiates return process.
+### Acceptance Criteria
 
-**Functional Requirements:**
-* Allow users to select rented items they want to return.
-* Provide a return request form with fields for reason, condition, and return date.
-* Enable submission of the return request form.
-* Notify the renter or admin about the return request.
-* Allow cancellation of the return request if not yet approved.
+#### Scenario: Initiating Live Chat
+Given that I am logged in as a user,
+When I navigate to the platform's interface,
+Then I see an option to initiate a live chat with the respective renter associated with a rental listing or service.
 
-### 3.1.15. **Book Delivery Man**
-**Description and Priority:**
-This feature allows users to request a delivery person for item pickup or drop-off. It is of high priority.
+#### Scenario: Live Chat Interface
+Given that I have initiated a chat with the renter,
+When the chat interface opens,
+Then I see a real-time messaging window where I can type and send messages to the renter.
 
-**Stimulus/Response Sequences:**
-* User selects delivery service.
-* Specifies pickup/drop-off location and time.
+#### Scenario: Communication and Interaction
+Given that the chat is active between me and the renter,
+When I send a message or receive one from the renter,
+Then I receive a notification highlighting new messages and the chat interface updates in real-time.
 
-**Functional Requirements:**
-* Offer options for delivery services with details (if available).
-* Provide forms to input pickup/drop-off location, date, and time.
-* Enable booking confirmation after providing necessary details.
-* Notify both user and delivery personnel about the booking details.
-* Allow users to track the status of their booked delivery.
+#### Scenario: Ending the Chat
+Given that the conversation is concluded or I no longer require immediate assistance,
+When I choose to end the chat session,
+Then I have the option to close the chat window or leave the conversation, returning to the platform's main interface.
+
+## Initiating a Return Request
+
+### As a
+Registered user (Buyer or Customer)
+
+### I want
+To initiate a return request for a purchased item
+
+### So that
+I can return the item and receive a refund or replacement
+
+### Acceptance Criteria
+
+#### Scenario: Identifying the Need to Return
+Given that I have purchased an item,
+When I encounter issues such as:
+- Received a damaged or defective item
+- Received an incorrect item
+- Changed my mind about the purchase (if applicable)
+
+Then I decide to initiate a return request.
+
+#### Scenario: Initiating the Return Request
+Given that I want to return an item,
+When I navigate to the platform's interface,
+Then I locate the order history or purchase details related to the item.
+
+When I select the specific item I wish to return,
+Then I find an option or button labeled "Initiate Return" or "Request Return."
+
+#### Scenario: Providing Return Details
+Given that I've chosen to initiate a return request,
+When prompted, I provide necessary details such as:
+- Reason for return (defective, damaged, incorrect, changed mind, etc.)
+- Desired resolution (refund, replacement, exchange)
+- Supporting evidence (photos, description of issue)
+
+#### Scenario: Confirmation and Submission
+Given that I've provided return details,
+When I review the information provided,
+Then I submit the return request.
+
+Upon submission:
+- I receive a confirmation message indicating the successful initiation of the return request.
+- The platform informs me about the next steps and the expected timeframe for processing the return.
+
+## Booking a Delivery Man
+
+### As a
+Registered user (Sender or Customer)
+
+### I want
+To request a delivery for transporting items/packages
+
+### So that
+I can ensure safe and timely delivery of my items/packages to the intended destination
+
+### Acceptance Criteria
+
+#### Scenario: Requesting Delivery
+Given that I need to send items/packages,
+When I access the platform's interface,
+Then I find an option to request a delivery service.
+
+#### Scenario: Providing Delivery Details
+Given that I'm requesting a delivery,
+When prompted, I specify details such as:
+- Pickup location
+- Delivery destination
+- Size/weight of items/packages
+- Preferred delivery time window (if applicable)
+- Special instructions or handling requirements
+
+#### Scenario: Submitting the Request
+Given that I've provided delivery details,
+When I submit the request,
+Then the platform forwards the request to the admin responsible for managing delivery services.
+
+Upon submission:
+- I receive a confirmation message indicating the successful submission of the delivery request.
+- The admin responsible for bookings receives notification of the new delivery request.
+
+#### Scenario: Tracking the Delivery Status
+Given that the delivery request is submitted,
+When I want to check the status of my delivery,
+Then the platform provides a tracking feature allowing me to monitor the progress of the delivery request.
+
+#### Scenario: Confirmation and Completion
+Given that the admin arranges the delivery,
+When the delivery is completed,
+Then I receive a notification confirming the delivery completion and providing details about the successful delivery.
+
 
 ### 3.1.16. **Add an Item**
 
