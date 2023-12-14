@@ -435,22 +435,22 @@ I can directly communicate and address queries or concerns in real-time.
 
 #### Acceptance Criteria
 
-##### Scenario: Initiating Live Chat
+#### Scenario: Initiating Live Chat
 Given that I am logged in as a user,
 When I navigate to the platform's interface,
 Then I see an option to initiate a live chat with the respective renter associated with a rental listing or service.
 
-##### Scenario: Live Chat Interface
+#### Scenario: Live Chat Interface
 Given that I have initiated a chat with the renter,
 When the chat interface opens,
 Then I see a real-time messaging window where I can type and send messages to the renter.
 
-##### Scenario: Communication and Interaction
+#### Scenario: Communication and Interaction
 Given that the chat is active between me and the renter,
 When I send a message or receive one from the renter,
 Then I receive a notification highlighting new messages and the chat interface updates in real-time.
 
-##### Scenario: Ending the Chat
+#### Scenario: Ending the Chat
 Given that the conversation is concluded or I no longer require immediate assistance,
 When I choose to end the chat session,
 Then I have the option to close the chat window or leave the conversation, returning to the platform's main interface.
@@ -468,7 +468,7 @@ I can return the item and receive a refund or replacement
 
 #### Acceptance Criteria
 
-##### Scenario: Identifying the Need to Return
+#### Scenario: Identifying the Need to Return
 Given that I have purchased an item,
 When I encounter issues such as:
 - Received a damaged or defective item
@@ -477,7 +477,7 @@ When I encounter issues such as:
 
 Then I decide to initiate a return request.
 
-##### Scenario: Initiating the Return Request
+#### Scenario: Initiating the Return Request
 Given that I want to return an item,
 When I navigate to the platform's interface,
 Then I locate the order history or purchase details related to the item.
@@ -485,14 +485,14 @@ Then I locate the order history or purchase details related to the item.
 When I select the specific item I wish to return,
 Then I find an option or button labeled "Initiate Return" or "Request Return."
 
-##### Scenario: Providing Return Details
+#### Scenario: Providing Return Details
 Given that I've chosen to initiate a return request,
 When prompted, I provide necessary details such as:
 - Reason for return (defective, damaged, incorrect, changed mind, etc.)
 - Desired resolution (refund, replacement, exchange)
 - Supporting evidence (photos, description of issue)
 
-##### Scenario: Confirmation and Submission
+#### Scenario: Confirmation and Submission
 Given that I've provided return details,
 When I review the information provided,
 Then I submit the return request.
@@ -514,12 +514,12 @@ I can ensure safe and timely delivery of my items/packages to the intended desti
 
 #### Acceptance Criteria
 
-##### Scenario: Requesting Delivery
+#### Scenario: Requesting Delivery
 Given that I need to send items/packages,
 When I access the platform's interface,
 Then I find an option to request a delivery service.
 
-##### Scenario: Providing Delivery Details
+#### Scenario: Providing Delivery Details
 Given that I'm requesting a delivery,
 When prompted, I specify details such as:
 - Pickup location
@@ -528,7 +528,7 @@ When prompted, I specify details such as:
 - Preferred delivery time window (if applicable)
 - Special instructions or handling requirements
 
-##### Scenario: Submitting the Request
+#### Scenario: Submitting the Request
 Given that I've provided delivery details,
 When I submit the request,
 Then the platform forwards the request to the admin responsible for managing delivery services.
@@ -537,12 +537,12 @@ Upon submission:
 - I receive a confirmation message indicating the successful submission of the delivery request.
 - The admin responsible for bookings receives notification of the new delivery request.
 
-##### Scenario: Tracking the Delivery Status
+#### Scenario: Tracking the Delivery Status
 Given that the delivery request is submitted,
 When I want to check the status of my delivery,
 Then the platform provides a tracking feature allowing me to monitor the progress of the delivery request.
 
-##### Scenario: Confirmation and Completion
+#### Scenario: Confirmation and Completion
 Given that the admin arranges the delivery,
 When the delivery is completed,
 Then I receive a notification confirming the delivery completion and providing details about the successful delivery.
