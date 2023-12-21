@@ -308,67 +308,62 @@ As an admin, I want to review a list of pending product return requests. I will 
 
 
 ### 3.1.5. **View Item**
-**Description and Priority:**
-This feature allows users (rentee) to view details of items available for rent, categorized by product types. Given its importance in user interaction, it is of high priority.
 
-**Stimulus/Response Sequences:**
-* User (rentee) accesses the system.
-* System displays a catalog of available items categorized by product types (electronics, jewelry, clothing, home appliances, gadgets, books, stationaries, furniture etc.).
-* User (rentee) selects a specific category or product type to view detailed information.
+As a platform user (renter or rentee), I want to view detailed information about a specific item to make an informed decision.
 
-**Functional Requirements:**
-* The system shall provide a visually appealing catalog of available items with images, descriptions, and rental details, categorized by product types.
-* Each item listing shall include information such as product name, description, rental price, and availability status.
-* Users (rentees) shall have the option to click on an item to view detailed information.
-* The system shall display a detailed item page, including additional information, images, and user reviews if available.
-* Users (rentees) shall have the option to navigate back to the catalog or perform other actions from the detailed item page.
+**Success**
+
+* Clicking on an item displays its details, including product specifications, rental terms, images, and user reviews if available.
+* Users can easily navigate back to the product listing page.
+
+**Failure**
+
+* If the item does not exist or there is an issue retrieving its information, a clear error message is displayed.
+* In case of unauthorized access attempts, users are redirected to the login page.
 
 ### 3.1.6. **Search Item**
-**Description and Priority:**
-This feature enables users (rentees) to search for specific items within the platform, considering different product categories. Given its importance in user navigation, it is of high priority.
 
-**Stimulus/Response Sequences:**
-* User (rentee) accesses the system.
-* System displays a search bar.
-* User (rentee) enters search queries, including product categories.
-* System provides search results based on the entered queries, categorized by product types.
+As a platform user (renter or rentee), I want to search for items based on specific criteria to quickly find what I need.
 
-**Functional Requirements:**
-* The system shall provide a search functionality with a search bar prominently displayed.
-* Users (rentees) shall be able to enter keywords, names, or other search criteria into the search bar, specifying product categories.
-* The system shall dynamically filter and display search results as the user (rentee) types, categorized by product types.
-* Search results shall include relevant items with images, descriptions, and rental details, organized by product categories.
-* Users (rentees) shall have the option to click on a search result to view detailed information about the item.
+**Success**
+
+* The search functionality allows users to enter keywords, filter by product type, price range, and other relevant parameters.
+* Search results are displayed in a clear and organized manner, with relevant items presented first.
+
+**Failure**
+
+* If no results match the search criteria, a user-friendly message informs the user about the lack of matches.
+* The search functionality gracefully handles any technical issues and provides an error message.
 
 ### 3.1.7 **Add Items to Cart**
-**Description and Priority:** 
-This feature allows users (rentees) to add desired items from different product categories to their shopping cart. Given its role in the order placement process, it is of high priority.
 
-**Stimulus/Response Sequences:**
-* User (rentee) accesses the system.
-* User (rentee) views an item from any product category.
-* User (rentee) clicks on an "Add to Cart" button.
-* System adds the selected item to the user's (rentee’s) shopping cart.
+As a platform user (renter or rentee), I want to add selected items to my cart for convenient checkout.
 
-**Functional Requirements:**
-* The system shall display an "Add to Cart" button on each item's detailed page.
-* Users (rentees) shall have the option to add multiple items from different product categories to their cart.
-* The system shall update the cart in real-time, displaying the total number of items added.
-* Users (rentees) shall have the option to view and edit the contents of their cart before proceeding to checkout.
-* The system shall store the user's cart contents for future sessions.
+**Success**
+
+* Users can easily add items to their cart with a single click from the item details page or the product listing.
+* The cart displays a summary of selected items, including quantity, total cost, and an option to proceed to checkout.
+
+**Failure**
+
+* If there are issues adding items to the cart (e.g., out of stock), users receive a clear error message.
+* The system handles attempts to manipulate the cart content or prices, ensuring data integrity.
+
 
 ### 3.1.8. **Select Return Type**
-**Description and Priority:**
-This feature allows users to specify the return time for rented items during the order placement process, considering different product categories. Given its importance in the user's renting experience, it is of high priority.
 
-**Stimulus/Response Sequences:**
-* User (rentee) proceeds to the checkout process.
-* System prompts the user to select a return time for each rented item, considering different product categories.
+As a platform user (renter), I want to specify the return time for the items I intend to rent.
 
-**Functional Requirements:**
-* During the checkout process, the system shall prompt the user (rentee) to specify the return time for each rented item in the cart, considering different product categories.
-* Users (rentees) shall have the option to choose from predefined return time intervals (e.g., 7 days, 14 days), specified for each product category.
-* The system shall display the selected return time for each item in the order summary.
+**Success**
+
+* During the checkout process, renters can select a return date and time that aligns with their rental period.
+* The system validates the return time to ensure it falls within acceptable parameters.
+
+**Failure**
+
+* If the selected return time is invalid or conflicts with other reservations, users receive a clear error message.
+* The system prompts users to correct the return time before completing the checkout process.
+
 
 ### 3.1.9. **Order Placement and Cancellation**
 As a rentee, we can place an order for our selected products that are already added to the cart. Also, we can cancel an order.
