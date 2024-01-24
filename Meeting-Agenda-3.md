@@ -1,8 +1,8 @@
 ## Date Time and Platform
-'25 january 2024' '10:00 AM' 'CSE Department'
+`25 January 2024` `10:00 AM` `CSE Department`
 ## Meeting Chair and Note Taker
-'Iffat Ara Sanzida'
-'Sumaita Binte Shorif '
+`Iffat Ara Sanzida`
+`Sumaita Binte Shorif`
 ## Information Updates/Reminders
 * We are going to work on a Renting System web application.
 * Everyone should know the basics of structuring a web application.
