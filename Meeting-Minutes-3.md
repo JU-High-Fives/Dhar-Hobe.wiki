@@ -52,8 +52,6 @@
 | 1. Design Principles: DRY, KISS    |  AA         |  31/01/2024          |
 | 2. Design Pattern: Adapter        | AA          |   31/01/2024          |
 
-![Meeting_Minute_03_page-0001](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/8c3d96a9-ecb9-4b3a-8cd8-cf7930d35f4f)
+![1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/ae78847a-6828-42b8-ab8b-7e2a63feffb0)
+![2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/27547e29-692f-4018-80ee-00fadc5fcf12)
 
-![Meeting_Minute_03_page-0002](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/eb772b9c-ef39-40cb-a2f7-0203fc813eb8)
-
-|--|--|
