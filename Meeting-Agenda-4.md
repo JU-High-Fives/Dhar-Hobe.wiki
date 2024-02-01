@@ -1,5 +1,5 @@
 ## Date Time and Platform
-`02 February 2024` `11:00 PM` `Google Meet`
+`03 February 2024` `10:00 AM` `Google Meet`
 ## Meeting Chair and Note Taker
 `Jannatul Ferdoush` `Fariha Rahman Saba`
 ## Information Updates/Reminders
@@ -11,4 +11,4 @@
 ## General Items
 * Allocate features for team members to start implementation.
 
-![Meeting 4 agenda](https://github.com/JU-High-Fives/Dhar-Hobe/assets/50805240/55990db1-8f1c-4428-b6f5-80bf68aeba2d)
+![Meeting-04-Agenda_page-0001](https://github.com/JU-High-Fives/Dhar-Hobe/assets/50805240/22d265f5-056f-4ace-ac25-a6a4f29fbe90)
