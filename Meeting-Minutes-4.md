@@ -26,36 +26,14 @@
 | 3. Search for item     |     SB    |  14/02/2024          |
 | 4. Add items to cart   |     SB    |  14/02/2024          |
 | 4. Add items to cart   |     SB    |  14/02/2024          |
-| 4. Add items to cart   |     SB    |  14/02/2024          |
-| 4. Add items to cart   |     SB    |  14/02/2024          |
-| 4. Add items to cart   |     SB    |  14/02/2024          |
-| 4. Add items to cart   |     SB    |  14/02/2024          |
-| 4. Add items to cart   |     SB    |  14/02/2024          |
-
-| ACTION                | MEMBER(S) | DEADLINE    |
-|-----------------------|-----------|-------------|
-| 1. Integration Testing  |  SB         |   31/01/2024           |
-
-## Testing (Unit)
-
-| ACTION                | MEMBER(S) | DEADLINE    |
-|-----------------------|-----------|-------------|
-| 1. Unit Testing       |  JF         |   31/01/2024           |
-
-## Design Architecture and Pattern
-
-| ACTION                | MEMBER(S) | DEADLINE    |
-|-----------------------|-----------|-------------|
-| 1. MVT Architecture      |  FR         |    31/01/2024            |
-| 2. Design Pattern: Observer        |   FR        |    31/01/2024            |
+| 5. Select payment option   |    JF    |  14/02/2024          |
+| 6. Checkout   |     JF    |  14/02/2024          |
+| 7. Send a return request   |     FR    |  14/02/2024          |
+| 8. Book delivery man   |     FR    |  14/02/2024          |
+| 9. Add an item - renter   |     AA    |  14/02/2024          |
+| 10. Re-available item request - rentee   |     SB    |  14/02/2024          |
 
 
-## Design Principles and Pattern
-
-| ACTION                | MEMBER(S) | DEADLINE    |
-|-----------------------|-----------|-------------|
-| 1. Design Principles: DRY, KISS    |  AA         |  31/01/2024          |
-| 2. Design Pattern: Adapter        | AA          |   31/01/2024          |
 
 |![1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/ffdc1739-17b9-4a38-b980-6d8fe86fed69)|![2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/75ca99ac-9bfa-46d5-b338-66f601bdc05e)|
 |--|--|
