@@ -33,5 +33,6 @@
 | 9. Add an item - renter   |     AA    |  14/02/2024          |
 | 10. Re-available item request - rentee   |     SB    |  14/02/2024          |
 
-<img width="407" alt="1" src="https://github.com/JU-High-Fives/Bhara-Hobe/assets/80389310/835fe7b1-3ff1-4b6c-bfd5-d8ee80cde1b3">
-<img width="293" alt="2" src="https://github.com/JU-High-Fives/Bhara-Hobe/assets/80389310/29321bde-1b21-442d-add7-d04592d6c440">
+<img width="290" alt="1" src="https://github.com/JU-High-Fives/Bhara-Hobe/assets/80389310/ebc2488b-a860-4fa5-b9f8-389287492fe5">
+<img width="293" alt="2" src="https://github.com/JU-High-Fives/Bhara-Hobe/assets/80389310/90ab7d64-b0f9-4ac3-8ae7-dc9ded9c5fd8">
+
