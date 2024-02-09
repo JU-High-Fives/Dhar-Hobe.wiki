@@ -2,10 +2,13 @@
 `09 February 2024` `10:00 AM - 11:10 AM` `Google Meet`
 ## Attendees
 `Sanzida(IA)` `Jannat(JF)` `Sumaita(SB)` `Sathi(AA)` `Saba(FR)`
-## Decisions
-* We have decided to create a Sprint Backlog in an Excel sheet.
+## Decisions for Sprint01 Planning
+* We have decided to create a Product Backlog and Sprint Backlog in Trello.
+* Decided to maintain an excel sheet also for keeping track of sprint in more detail.
 * Decided a time for the SCRUM meeting at 10 pm every day.
-* The git commit message format will be <Action> by <name> 
+* Scrum master IA.
+* Scrum Team members IA, SB, FR, JF, AA.
+* The git commit message format will be << Action >> by << name >> 
 * Decided to create branch for every member in the format rent_memberName.
 
 
@@ -13,7 +16,7 @@
 
 | ACTION                | MEMBER(S) | DEADLINE    |
 |-----------------------|-----------|-------------|
-| Making Sprint 01 backlog         | IA, SB, FR, JF, AA        | 09/02/2024   |
+| Making Product Backlog and Sprint 01 backlog         | IA, SB, FR, JF, AA        | 09/02/2024   |
 
 
 
