@@ -498,14 +498,13 @@ Upon submission:
 
 ### 3.1.15 **Booking a Delivery Man**
 
-#### As a
-Registered user (Sender or Customer)
+#### As an Admin
 
 #### I want
-To request a delivery for transporting items/packages
+To request a delivery for transporting items/packages for the rentees
 
 #### So that
-I can ensure safe and timely delivery of my items/packages to the intended destination
+I can ensure safe and timely delivery of renter's items/packages to the intended destination
 
 #### Acceptance Criteria
 
