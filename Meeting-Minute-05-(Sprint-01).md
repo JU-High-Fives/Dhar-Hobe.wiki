@@ -1,0 +1,20 @@
+## Date, Time and Location
+`09 February 2024` `10:00 AM - 11:10 AM` `Google Meet`
+## Attendees
+`Sanzida(IA)` `Jannat(JF)` `Sumaita(SB)` `Sathi(AA)` `Saba(FR)`
+## Decisions
+* We have decided to create a Sprint Backlog in an Excel sheet.
+* Decided a time for the SCRUM meeting at 10 pm every day.
+* The git commit message format will be <Action> by <name> 
+* Decided to create branch for every member in the format rent_memberName.
+
+
+## General Actions
+
+| ACTION                | MEMBER(S) | DEADLINE    |
+|-----------------------|-----------|-------------|
+| Making Sprint 01 backlog         | IA, SB, FR, JF, AA        | 09/02/2024   |
+
+
+
+![Meeting_Minutes_05 (Sprint 01)-page0001](https://github.com/JU-High-Fives/Bhara-Hobe/assets/51289468/f434d45c-55f9-4fa5-b155-70522dd4cb03)
