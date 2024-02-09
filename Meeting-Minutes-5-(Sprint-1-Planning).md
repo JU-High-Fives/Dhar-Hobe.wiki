@@ -2,7 +2,7 @@
 `09 February 2024` `10:00 AM - 11:10 AM` `Google Meet`
 ## Attendees
 `Sanzida(IA)` `Jannat(JF)` `Sumaita(SB)` `Sathi(AA)` `Saba(FR)`
-## Decisions for Sprint01 Planning
+## Decisions for Sprint1 Planning
 * We have decided to create a Product Backlog and Sprint Backlog in Trello.
 * Decided to maintain an excel sheet also for keeping track of sprint in more detail.
 * Decided a time for the SCRUM meeting at 10 pm every day.
