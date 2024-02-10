@@ -12,7 +12,7 @@
 
 2. **JF:** ✅Created payment app, ✅added payment form that shows successful message on submission, ✅added unit testing, ✅TDD, ✅documentation and ✅pushed my branch rent_jannat on github
 
-3. **SB:** ✅Branch Creation, ✅Created search app, ✅added search bar to the nav bar
+3. **SB:** ✅Branch Creation, ✅Created search app, ✅added search bar, ✅pushed it to the branch rent_sumaita
 
 4. **FR:** ✅  created delivery app ✅ created 2 models for booking delivery app ✅ registed those model in admin panel ✅  created a branch and pushed the code
 
