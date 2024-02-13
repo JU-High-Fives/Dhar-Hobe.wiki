@@ -8,16 +8,24 @@
 ## Daily Task Progress
 
 1. **IA:** 
+
 ✅Implemented Send email function successfully.
+
 ✅ Created a new services.py file
+
 ✅ Created ProductService class and EmailService class and implemented email functionalities.
+
 ✅ Applied SOLID on ProductService and EmailService class
+
 ✅ Applied documentation.
+
 ✅ Applied unit testing
+
 ✅ Pushed to branch rent_sanzida
   
 
 2. **JF:** 
+
 ✅ Created Order Model
 
 ✅ Showed list of orders
