@@ -18,8 +18,13 @@
   
 
 2. **JF:** 
-✅ unit testing.
-✅ Will implement advance payment.
+✅ Created Order Model
+
+✅ Showed list of orders
+
+✅ Faced Unit testing problems
+
+✅ Will fix unit testing after integrating order model with payment views
 
 3. **SB:** 
 ✅modified the view responsible for handling the search results
