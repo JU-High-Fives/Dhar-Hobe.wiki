@@ -58,13 +58,13 @@
 
 5. **AA:** 
 
-✅ Super user creation
+✅ Made functions for select item in view.py
+ 
+✅ Create Super user admin panel
 
-✅ add url
+✅ Created links in the urls file of select item 
 
-✅ create views for item select
+✅  coding convention those functions
 
-✅ coding convention
-
-✅ Documentation.
+✅ Added documentation
 
