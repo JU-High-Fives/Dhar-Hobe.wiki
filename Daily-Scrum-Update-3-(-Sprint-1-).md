@@ -35,23 +35,38 @@
 ✅ Will fix unit testing after integrating order model with payment views
 
 3. **SB:** 
+
 ✅modified the view responsible for handling the search results
-✅created test_search.py 
-✅wrote test cases 
+
+✅created test_search.py
+ 
+✅wrote test cases
+ 
 ✅conducted documentation
+
 ✅pushed it to the branch sumaita_rent
 
 4. **FR:** 
+
 ✅ created forms.py file for my delivery app 
+
 ✅ created html files 
+
 ✅ added documentations 
+
 ✅ renamed my branch name 
+
 ✅ pushed codes to my branch
 
 5. **AA:** 
+
 ✅ create model for item select 
-✅ register model in admin panel 
-✅ documentation 
+
+✅ register model in admin panel
+ 
+✅ documentation
+ 
 ✅ added select-item.html
+
 ✅ Pushed to branch rent_sathi
 
