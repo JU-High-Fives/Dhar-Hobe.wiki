@@ -17,7 +17,7 @@
 | What went well                | What went wrong | How can we improve    |
 |-----------------------|-----------|-------------|
 | Payment Feature went well and completed successfully       | Problems faced regarding credit card       | Will recheck and add more test-cases   |
-| Book Deliveryman feature went smoothly.          |   Couldn’t fully integrate the delivery service with the tracking feature        |    Will improve the tracking feature by integrating “Pathao” API        |
+| Book Deliveryman feature went smoothly.          |   Couldn’t integrate the order tracking       |    Will improve the tracking feature by integrating “Pathao” API        |
 | Review, Add Product Request features went smoothly |   Problems faced regarding sending email from different Domains (eg. From gmail domain to juniv domain)       |     Will have to integrate several mail domains          |
 | Search based on Categories went smoothly.     |    Problems faced related to integrating search libraries, optimizing search algorithms    |  Identify and prioritize additional features or functionality that would enhance the search experience for users. Will consider implementing features such as autocomplete suggestions, faceted search, or advanced filtering options to improve usability and efficiency.          |
 | In add item by renter feature, adding items went smoothly   |     Faced problems related to branch creating, pushing commits to github. Could not implement select item feature|  Will improve this feature by creating forms          |
