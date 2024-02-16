@@ -31,8 +31,8 @@
 * We have taken a deep dive into testing frameworks such as unittest and pytest, and finally decided that unittest works the best for us ensuring the quality and reliability of our code. 
 * Our commitment to clear and concise communication is reflected in our proficient use of Discord channels to discuss and thus solve all kinds of problems we have faced during sprint 1.
 
+![1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/0edf6d22-f802-48ee-8bff-37b29b7c751c)
+![2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/66408f27-c3d0-4a26-ac8a-16e353ab28e4)
+![3](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/25532c92-ed7e-424b-b3ed-e991eb170295)
 
-![1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/8a364c10-1fc3-491c-923f-27e22935f872)
-![2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/09d9f4b2-60bc-4d13-87fb-8f91d08b980d)
-![3](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/a1852cd3-ac8b-4182-a009-731f2df86e8e)
 
