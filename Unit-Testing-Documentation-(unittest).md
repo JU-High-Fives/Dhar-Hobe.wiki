@@ -18,7 +18,7 @@ To find the codes [Click Here](https://github.com/jannat-349/Unit-test-practice-
 
 <img src="https://github.com/jannat-349/Unit-test-practice-in-python/assets/50805240/10cc5db7-5617-42b6-b9de-1fdf5b28a15f" alt="image" height="100"/>
 
-3. Inside the `TestCustomer` class, write down a `setUpClass` that will run before everything. We can use this to define global variables or databases. Also a `tearDownClass` that will run after everything. We can delete the global variables or databases here.
+3. Inside the `TestCustomer` class, write down a `setUpClass` that will run before everything. We can use this to define global variables, instances, form data, and databases. Also a `tearDownClass` that will run after everything. We can delete the global variables, instances, form data, and adatabases here.
 4. Write down a `setUp` function that will run before every test case. We can declare common functionalities like customer creation here. Similarly, a `tearDown` function for deletion.
 
 <img src="https://github.com/jannat-349/Unit-test-practice-in-python/assets/50805240/607f8995-438d-4ffd-a53d-491bfb4c3fc5" alt="image" height="400"/>
@@ -38,6 +38,8 @@ To find the codes [Click Here](https://github.com/jannat-349/Unit-test-practice-
 8. Now run the file. It will show OK if there is no error(like below). Otherwise it will show error.
 
 <img src="https://github.com/jannat-349/Unit-test-practice-in-python/assets/50805240/d60dd9dc-30f6-4095-a329-5ce0ef515e25" alt="image" height="400"/>
+
+9. You have to add documentation for each test file and its test cases. You can find how to add documentation for test file from [here](https://github.com/JU-High-Fives/Dhar-Hobe/wiki/Documentation-Tool-1-:-Sphinx)
 
 ## Video Link
 [Click Here](https://youtu.be/6tNS--WetLI?si=KQ3RxWsW7jeBPvSW)
