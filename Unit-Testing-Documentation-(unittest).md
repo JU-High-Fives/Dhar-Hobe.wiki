@@ -1,3 +1,6 @@
+## Author:  
+_`Jannatul Ferdoush (JF)`_
+
 Unit testing is applied on every individual unit of a software product. In python, there is a built in library called `unittest` for unit testing.
 ## Benefits
 - Early Bug Detection
