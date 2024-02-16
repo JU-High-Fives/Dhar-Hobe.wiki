@@ -6,7 +6,7 @@
 ## Attendees
 `Sanzida(IA)` `Jannat(JF)` `Sumaita(SB)` `Saba(FR)` `Sathi(AA)` 
 
-## SPRINT 1 EVALUATION IN RETROSPECT
+## Sprint 1 Evaluation in Retrospect
 * What went well?
 * What went wrong? 
 * How can we improve?
