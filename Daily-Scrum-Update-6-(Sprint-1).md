@@ -19,8 +19,8 @@
 ✅ Will implement monthly payment and apply TDD
 
 3. **SB:** 
-✅ Updated views.py, models.py, search_results.html to add keyword-based search functionality
-✅ Added Documentation
+✅ Completed features of  Sprint1 
+✅ Will fix coding convention and TDD report tomorrow.
 
 4. **FR:** 
 ✅ Added tracking feature
