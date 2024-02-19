@@ -1,4 +1,3 @@
-## Daily Scrum Update (Sprint 2)
 `19 February, 2024` `11:00 AM - 11:15 AM` `Google Meet`
 ## Editor
 `Fariha Rahman Saba(FR)`
