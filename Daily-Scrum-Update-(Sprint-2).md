@@ -1,8 +1,11 @@
+## Date Time and Platform
 `19 February, 2024` `11:00 AM - 11:15 AM` `Google Meet`
 ## Editor
 `Fariha Rahman Saba(FR)`
+## Frequency & Meeting Length
+`Daily` `15 minutes`
 
-## Actions
+## Daily Task Progress
 
 | MEMBER(S)                | What we did yesterday? |  What problems faced?   | What will do today? |
 |-----------------------|-----------|---------------------------------------------------------------|
