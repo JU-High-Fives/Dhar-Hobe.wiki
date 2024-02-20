@@ -453,29 +453,29 @@ Then I have the option to close the chat window or leave the conversation, retur
 ### 3.1.14 **Initiating a Return Request**
 
 #### As a
-Registered user (Buyer or Customer)
+Registered user (Renter or Customer)
 
 #### I want
-To initiate a return request for a purchased item
+To initiate a return request for a rented item
 
 #### So that
-I can return the item and receive a refund or replacement
+I can return the item and receive the necessary documentation, such as receipts or invoices, for billing purposes, and ensure that the purpose of the return request has been fulfilled.
 
 #### Acceptance Criteria
 
 #### Scenario: Identifying the Need to Return
-Given that I have purchased an item,
+Given that I have rented an item,
 When I encounter issues such as:
 - Received a damaged or defective item
-- Received an incorrect item
-- Changed my mind about the purchase (if applicable)
+- Received an item not meeting the specified requirements
+- Changed my mind about the rental (if applicable)
 
 Then I decide to initiate a return request.
 
 #### Scenario: Initiating the Return Request
-Given that I want to return an item,
-When I navigate to the platform's interface,
-Then I locate the order history or purchase details related to the item.
+Given that I want to return a rented item,
+When I access the platform's interface,
+Then I locate the rental history or rental details related to the item.
 
 When I select the specific item I wish to return,
 Then I find an option or button labeled "Initiate Return" or "Request Return."
@@ -483,8 +483,8 @@ Then I find an option or button labeled "Initiate Return" or "Request Return."
 #### Scenario: Providing Return Details
 Given that I've chosen to initiate a return request,
 When prompted, I provide necessary details such as:
-- Reason for return (defective, damaged, incorrect, changed mind, etc.)
-- Desired resolution (refund, replacement, exchange)
+- Reason for return (defective, damaged, not as described, changed mind, etc.)
+- Desired resolution (receipts or invoices)
 - Supporting evidence (photos, description of issue)
 
 #### Scenario: Confirmation and Submission
@@ -495,6 +495,7 @@ Then I submit the return request.
 Upon submission:
 - I receive a confirmation message indicating the successful initiation of the return request.
 - The platform informs me about the next steps and the expected timeframe for processing the return.
+- The platform verifies if the purpose of the return request has been fulfilled, and notifies me accordingly.
 
 ### 3.1.15 **Booking a Delivery Man**
 
