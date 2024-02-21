@@ -10,7 +10,7 @@
 | MEMBER(S) | What we did yesterday?                                          | What problems faced? | What will do today?                                    |
 |-----------|------------------------------------------------------------------|-----------------------|--------------------------------------------------------|
 | 1. IA     | Created HTML page for return request   | Issues regarding link between HTML page and return request view                  |  Planning to resolve the issue, will implement backend of return request |
-| 2. FR     |    |                      |  |
+| 2. FR     |  Created models for return request  |       Issues regarding designing database               | Will create forms, views and templates  |
 | 3. SB     |               |                     |                                           |
 | 4. JF     |     Started completing the advance payment method  | Having issues with credit card credentials.Could not push anything to github                    |       Planning to complete the checkout functionality today                                               | 
 | 5. AA     |     Created Html for select item         | None                     |                       |
