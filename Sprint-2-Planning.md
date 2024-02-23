@@ -1,7 +1,8 @@
 # Planning flow for Sprint-2 for Dhar Hobe- A Bangladesh Product Renting System
 
-## Introduction
+## Decisions for Sprint-2 Planning
 ## Sprint 2 Backlog
+## General Actions
 ## Feature IA
 * Task
 * Assigned to
