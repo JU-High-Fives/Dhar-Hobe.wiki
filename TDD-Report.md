@@ -36,7 +36,7 @@ Test Driven Development is the process in which test cases are written before th
 
 
 ## Test Case Fails
-
+**Feature: Review Add Product Request** <br>
 We have added 7 test cases, but 3 of them failed.
 | ![Test Case 1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/b4f98955-cfde-48b9-bfda-1ed91ed8c300) | ![Test Case 2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/e8643300-d9c2-443a-806d-2fa1b16f9595) |
 |-----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
@@ -65,6 +65,24 @@ We have checked if the function is now performing ok for the test case by the fo
 
 Also, we have modified the template code in `approved_rqsts.html` and `disapproved_rqsts.html` as there were some errors. After modifying the needed codes in `views.py` file and template files, we have successfully passed all the test cases written in the `tests.py` file.
 ![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/a356efac-d31d-42f2-a888-4788a3b4d60c)
+
+## Test Cases Fails
+**Feature: Review Return Product Request** <br>
+For TDD, we have written the test cases first for ReturnRequest feature.<br>
+![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/322cb6d4-7398-4c42-a5ff-4bb2e921c1cc)<br>
+After running the test cases, we can see that the test case fails.<br>
+![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/19ee9d7b-a073-4637-ad91-292e2e0f2784) <br>
+At that time, the body of the return_requests function in views.py was not fully implemented. That’s why test case failed. <br>
+![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/2a63c4b0-e936-4229-ad02-faf35597f69e)
+
+## Test Cases Passes
+After modifying the body of the return_requests function in views.py according to the test functions in tests.py, the code looks as following:<br>
+![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/e4d3e78c-0f8b-4a19-97bf-fcd32c1c7a4f) <br>
+After implementing the function body according to the test function, the test cases passes. <br>
+![image](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51289468/714476ea-1ba9-4f10-a207-41d3193f7932)
+
+
+
 
 ## Results
 
