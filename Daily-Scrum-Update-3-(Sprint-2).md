@@ -13,4 +13,4 @@
 | 2. FR     |    |            |        |
 | 3. SB     |    |       |            |
 | 4. JF     |  Started completing the advance payment method      | Having issues with credit card credential. Could not push anything to github   | Planning to complete the checkout functionality today
-| 5. AA     |   |    |  |
+| 5. AA     | create Html for select item  | None   |Will create views  |
