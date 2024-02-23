@@ -13,4 +13,4 @@
 | 2. FR     |   - | -         |  -     |
 | 3. SB     |  Created necessary css.style file and updated html file for UI and frontend development |  None    |     Database setup    |
 | 4. JF     |    Created monthly payment form and tried to integrate with payment model | Amount is not showing accurately    |   Apply integration test and then TDD   | 
-| 5. AA     |-   |-     | - |
+| 5. AA     | Slove the previously issue and  Will create forms and url  |None     |  Apply integration test|
