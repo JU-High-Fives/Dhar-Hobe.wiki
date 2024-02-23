@@ -10,5 +10,11 @@
 ## 4. TDD Report
 [<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">](https://github.com/JU-High-Fives/Dhar-Hobe/blob/main/resources/TDD%20Report.pdf)
 
-## 5. Sprint 1 Evaluation in Retrospect
+## 5. Sprint 1 Planning
+[<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">](https://github.com/JU-High-Fives/Dhar-Hobe/blob/e2eb9444193e72a8ebbafd852c62401d1c438572/resources/Sprint%201%20Planning.pdf)
+
+## 6. Sprint 1 Evaluation in Retrospect
 [<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">](https://github.com/JU-High-Fives/Dhar-Hobe/blob/main/resources/Retrospective%20Meeting_Minutes%20for%20Sprint%201.pdf)
+
+## 7. Sprint 2 Planning
+[<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">](https://github.com/JU-High-Fives/Dhar-Hobe/blob/e2eb9444193e72a8ebbafd852c62401d1c438572/resources/Sprint%202%20Planning.pdf)
