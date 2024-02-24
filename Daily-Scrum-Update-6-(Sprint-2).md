@@ -9,7 +9,7 @@
 
 | MEMBER(S) | What we did yesterday?                                          | What problems faced? | What will do today?                                    |
 |-----------|------------------------------------------------------------------|-----------------------|--------------------------------------------------------|
-| 1. IA     |     |                  |   |
+| 1. IA     |  Implemented Backend of Sending Email, Applied TDD on my feature, Updated the TDD Report   |   None               | Will apply CI using Github Actions, implement backend of log of approved and disapproved requests   |
 | 2. FR     |  |        |      |
 | 3. SB     |  Database schema setup |  None    |    Integration Testing    |
 | 4. JF     |    Added github actions for CI | test cases were failing    |    Fix the test cases and design new test cases   | 
