@@ -1,0 +1,16 @@
+## Date Time and Platform
+`24 February, 2024` `10:00 AM - 10:15 AM` `Google Meet`
+## Editor
+`Jannatul Ferdoush (JF)`
+## Frequency & Meeting Length
+`Daily` `15 minutes`
+
+## Daily Task Progress
+
+| MEMBER(S) | What we did yesterday?                                          | What problems faced? | What will do today?                                    |
+|-----------|------------------------------------------------------------------|-----------------------|--------------------------------------------------------|
+| 1. IA     |     |                  |   |
+| 2. FR     |  |        |      |
+| 3. SB     |  Database schema setup |  None    |    Integration Testing    |
+| 4. JF     |    Added github actions for CI | test cases were failing    |    Fix the test cases and design new test cases   | 
+| 5. AA     |   |     |  |
