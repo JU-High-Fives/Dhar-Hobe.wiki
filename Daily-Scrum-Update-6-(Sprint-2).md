@@ -13,4 +13,4 @@
 | 2. FR     |  |        |      |
 | 3. SB     |  Database schema setup |  None    |    Integration Testing    |
 | 4. JF     |    Added github actions for CI | test cases were failing    |    Fix the test cases and design new test cases   | 
-| 5. AA     |   |     |  |
+| 5. AA     | Apply integration testing and github actions for CI  |  test cases were failing    |slove the issue and then apply TDD  |
