@@ -13,4 +13,4 @@
 | 2. FR     |        |     |  |
 | 3. SB     |  Continuous Integration Pipeline established successfully, conducted integration testing |    Errors faced in running testcases    |  Will resolve testcase error and will add documentation and refinement   |  
 | 4. JF     | Successfully applied CI and tried to fix the test cases    |  Couldn't resolve all the test cases  |  design new test cases and try to solve previous ones.     | 
-| 5. AA     |   |      |  |
+| 5. AA     | Apply continous Integration with github action  |  test cases are fail    |slove the test cases issue  |
