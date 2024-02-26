@@ -17,7 +17,7 @@
 | What went well                | What went wrong | How can we improve    |
 |-----------------------|-----------|-------------|
 | Advance payment, monthly payment, checkout went well       | Amount updating issues with monthly payment arose       | Can be resolved with designing more test cases and TDD   |
-| -          |   -       |    -        |
+| Send a return request, sending email, CI, Test cases done successfully         |   ALl test cases are passed but GitHub actions not showing correct       |    Restructure files and folders        |
 | Review Return Request, Sending email and maintaining log of approved and disapproved request, CI went well. |   Problems faced regarding sending notification.       |     Implementation of sending notification, Friend request among renter and rentee, chatting options can improve the project.         |
 | Add to cart feature was completed smoothly and successfully.    |   Some of the test cases showed errors when run on GitHub Actions.    |  Updating testcases and ensuring that the necessary modules are available.          |
 | -   |-|  -          |
