@@ -1,0 +1,41 @@
+## Date, Time and Location
+`26 February 2024` `11:00 AM - 11:45 AM` `Google Meet`
+## Meeting Chair and Note-taker
+ `Sumaita Binte Shorif(SB)`
+
+## Attendees
+`Sanzida(IA)` `Jannat(JF)` `Sumaita(SB)` `Saba(FR)` `Sathi(AA)` 
+
+## Sprint 2 Evaluation Questions in Retrospect
+* What went well?
+* What went wrong? 
+* How can we improve?
+* What have we learnt? 
+
+## Evaluation and Analysis
+
+| What went well                | What went wrong | How can we improve    |
+|-----------------------|-----------|-------------|
+| Advance payment, monthly payment, checkout went well       | Amount updating issues with monthly payment arose       | Can be resolved with designing more test cases and TDD   |
+| -          |   -       |    -        |
+| Review Return Request, Sending email and maintaining log of approved and disapproved request, CI went well. |   Problems faced regarding sending notification.       |     Implementation of sending notification, Friend request among renter and rentee, chatting options can improve the project.         |
+| Add to cart feature was completed smoothly and successfully.    |   Some of the test cases showed errors when run on GitHub Actions.    |  Updating testcases and ensuring that the necessary modules are available.          |
+| -   |-|  -          |
+
+## Learning Outcome- What have we learnt?
+
+* GitHub Actions Integration: Explored and implemented GitHub Actions for automating workflows such as continuous integration and deployment.
+* Integration Testing: Conducted integration testing to ensure that different components of the application work well together.
+* Pytest Framework: Utilized the Pytest framework for writing and executing unit tests and integration tests efficiently.
+* Sphinx Documentation: Learned how to use Sphinx to generate documentation for our codebase, making it easier for developers to understand and use our code.
+* Effective Use of Project Management Tools:
+   * Trello: Leveraged Trello for effective project management, organizing tasks, and tracking progress.
+
+   * Discord: Utilized Discord for real-time communication among team members, facilitating quick discussions and issue resolutions.
+   * GitHub: Leveraged GitHub for version control, collaboration, wiki, and code review processes.
+* Timely Conduct of Meetings: Ensured that meetings were conducted on schedule, allowing team members to discuss progress, challenges, and plan upcoming tasks effectively.
+
+* Team Coordination: Maintained effective team coordination by regularly updating each other on progress, coordinating tasks, and providing support when needed.
+
+
+
