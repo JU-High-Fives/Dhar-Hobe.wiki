@@ -37,5 +37,8 @@
 
 * Team Coordination: Maintained effective team coordination by regularly updating each other on progress, coordinating tasks, and providing support when needed.
 
+![1](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/ad005eff-3b70-4a8a-8bea-b6a70fde49fa)
 
+![2](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/31603a86-0d38-4eb6-8a62-a23fcd3143e8)
 
+![3](https://github.com/JU-High-Fives/Dhar-Hobe/assets/51522304/54d34e75-8bc2-4894-b4c4-13ca953a24c8)
