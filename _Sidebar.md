@@ -18,3 +18,5 @@
 
 ## 7. Sprint 2 Planning
 [<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">](https://github.com/JU-High-Fives/Dhar-Hobe/blob/e2eb9444193e72a8ebbafd852c62401d1c438572/resources/Sprint%202%20Planning.pdf)
+## 8. CI Report
+[<img src="https://github.com/JU-High-Fives/Product-Management-System/blob/main/resources/Take_a_look_now.png" width="150">] (https://github.com/JU-High-Fives/Dhar-Hobe/blob/main/resources/cicd_report.pdf)
